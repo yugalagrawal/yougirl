@@ -7,6 +7,7 @@ import { ProductSummary } from "@/types/product";
 import { Sparkles, ArrowRight } from "lucide-react";
 import { HeroSection } from "@/components/home/HeroSection";
 import { MarqueeStrip } from "@/components/home/MarqueeStrip";
+import { HomeSearch } from "@/components/home/HomeSearch";
 
 export const dynamic = "force-dynamic";
 
@@ -34,6 +35,9 @@ export default async function HomePage() {
 
       {/* ─── MARQUEE STRIP ──────────────────────────────────────────────────── */}
       <MarqueeStrip />
+
+      {/* ─── SEARCH ─────────────────────────────────────────────────────────── */}
+      <HomeSearch />
 
       {/* ─── CATEGORIES ─────────────────────────────────────────────────────── */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
