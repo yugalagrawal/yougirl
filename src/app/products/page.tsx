@@ -42,7 +42,7 @@ export default async function ProductsPage({
     where.OR = [
       { name: { contains: params.q, mode: "insensitive" } },
       { description: { contains: params.q, mode: "insensitive" } },
-      { shortDescription: { contains: params.q, mode: "insensitive" } },
+      { tagline: { contains: params.q, mode: "insensitive" } },
     ];
   }
 
