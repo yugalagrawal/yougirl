@@ -179,7 +179,7 @@ export async function POST(request: Request) {
         data: { emailSentAt: new Date() },
       });
     } catch (emailError) {
-      console.error("Email send failed:", emailError);
+      console.error("[ORDER EMAIL FAILED] orderId:", order.id, "orderNumber:", orderNumber, "to:", data.customerEmail, "from:", FROM_EMAIL, "error:", JSON.stringify(emailError));
       // Don't fail the order if email fails
     }
 
