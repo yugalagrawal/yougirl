@@ -3,7 +3,13 @@
 import { useState, useRef } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
-import { getProductImageUrl } from "@/lib/cloudinary";
+
+// Inline URL builder — avoids importing the Node-only Cloudinary SDK in a client component
+function getProductImageUrl(publicId: string, opts: { width?: number; height?: number } = {}) {
+  const { width = 800, height = 800 } = opts;
+  const cloud = process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME;
+  return `https://res.cloudinary.com/${cloud}/image/upload/c_fill,w_${width},h_${height},q_auto,f_webp/${publicId}`;
+}
 
 interface Category {
   id: string;
