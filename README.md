@@ -1,4 +1,16 @@
+<div align="center">
+
 # YouGirl
+
+**A full D2C skincare store, built solo from catalog to admin panel, running at ₹0/month.**
+
+[Live store](https://yougirl.vercel.app) · [Build log](./BUILDLOG.md)
+
+![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2d3748?logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-38bdf8?logo=tailwindcss&logoColor=white)
+
+</div>
+
+**The product idea:** skincare shoppers do not know what suits their skin, so the skin quiz does the choosing: it ranks the whole catalog against skin type, concerns, allergies and budget, and explains every pick in plain English. Cash on delivery removes the payment-gateway barrier for first-time buyers.
 
 A full D2C skincare eCommerce site, built solo end-to-end — catalog to checkout to admin panel — as a product + build exercise in shipping a real online store for ₹0/month.
 
