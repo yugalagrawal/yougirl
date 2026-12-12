@@ -1,4 +1,4 @@
-import { prisma } from "@/lib/prisma";
+import { getCategory, getProductsByCategory } from "@/lib/catalog";
 import { notFound } from "next/navigation";
 import { ProductCard } from "@/components/product/ProductCard";
 import { ProductSummary } from "@/types/product";
@@ -10,7 +10,7 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const category = await prisma.category.findUnique({ where: { slug } });
+  const category = getCategory(slug);
   if (!category) return { title: "Category Not Found" };
   return { title: category.name, description: category.description ?? undefined };
 }
@@ -20,19 +20,10 @@ export const revalidate = 3600;
 export default async function CategoryPage({ params }: Props) {
   const { slug } = await params;
 
-  const category = await prisma.category.findUnique({ where: { slug } });
+  const category = getCategory(slug);
   if (!category) notFound();
 
-  const products = await prisma.product.findMany({
-    where: { categoryId: category.id, isActive: true },
-    orderBy: [{ isFeatured: "desc" }, { createdAt: "desc" }],
-    include: {
-      category: { select: { name: true, slug: true } },
-      images: { where: { isPrimary: true }, take: 1 },
-      skinConcerns: { select: { concern: true } },
-      skinTypes: { select: { skinType: true } },
-    },
-  });
+  const products = getProductsByCategory(slug);
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">

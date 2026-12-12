@@ -12,6 +12,8 @@
 
 **The product idea:** skincare shoppers do not know what suits their skin, so the skin quiz does the choosing: it ranks the whole catalog against skin type, concerns, allergies and budget, and explains every pick in plain English. Cash on delivery removes the payment-gateway barrier for first-time buyers.
 
+> **Sample site branch.** This branch (`sample-site`) is the database-free demo that runs at https://yougirl.yprojects.in. Catalog is static JSON, cart/orders/login run in the browser (demo OTP: any 6 digits). The full Prisma + Supabase store lives on `main`.
+
 A full D2C skincare eCommerce site, built solo end-to-end — catalog to checkout to admin panel — as a product + build exercise in shipping a real online store for ₹0/month.
 
 ## Features
@@ -36,4 +38,6 @@ npm install
 npm run dev
 ```
 
-See [BUILDLOG.md](./BUILDLOG.md) for a full, decision-by-decision writeup of how this was built.
+No database or environment variables are needed on this branch.
+
+See [BUILDLOG.md](./BUILDLOG.md) for a full, decision-by-decision writeup of how the original store was built.

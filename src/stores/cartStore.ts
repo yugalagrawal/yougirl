@@ -56,19 +56,12 @@ export const useCartStore = create<CartStore>()(
             items: [...state.items, { ...newItem, quantity: newItem.quantity ?? 1 }],
           };
         });
-        // Also sync to server
-        fetch("/api/cart", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ productId: newItem.productId, quantity: newItem.quantity ?? 1 }),
-        }).catch(console.error);
       },
 
       removeItem: (productId) => {
         set((state) => ({
           items: state.items.filter((i) => i.productId !== productId),
         }));
-        fetch(`/api/cart/${productId}`, { method: "DELETE" }).catch(console.error);
       },
 
       updateQuantity: (productId, quantity) => {
@@ -81,11 +74,6 @@ export const useCartStore = create<CartStore>()(
             i.productId === productId ? { ...i, quantity: Math.min(quantity, 10) } : i
           ),
         }));
-        fetch(`/api/cart/${productId}`, {
-          method: "PATCH",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ quantity }),
-        }).catch(console.error);
       },
 
       clearCart: () => set({ items: [] }),

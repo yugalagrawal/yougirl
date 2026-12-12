@@ -4,7 +4,6 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { CartDrawer } from "@/components/layout/CartDrawer";
-import { AuthProvider } from "@/components/providers/AuthProvider";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -24,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s | YouGirl",
   },
   description:
-    "Discover YouGirl's range of organic skincare crafted exclusively for women. Cleansers, serums, and moisturizers — pure ingredients, real results.",
+    "YouGirl is a sample D2C skincare website by YProjects: catalog, skin quiz, cart, checkout and OTP login. Want a store like this for your brand? Get in touch.",
   keywords: ["organic skincare", "women skincare", "natural beauty", "YouGirl"],
 };
 
@@ -36,12 +35,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${playfair.variable} ${dmSans.variable}`}>
       <body className="min-h-screen flex flex-col">
-        <AuthProvider>
-          <Header />
-          <CartDrawer />
-          <main className="flex-1">{children}</main>
-          <Footer />
-        </AuthProvider>
+        <Header />
+        <CartDrawer />
+        <main className="flex-1">{children}</main>
+        <Footer />
       </body>
     </html>
   );

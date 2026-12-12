@@ -1,0 +1,2908 @@
+{
+ "categories": [
+  {
+   "id": "cmxklvg2n0000rwre2ct6lmhs",
+   "name": "Cleansers",
+   "slug": "cleansers",
+   "description": "Gentle yet effective formulas that cleanse without stripping your skin's natural barrier.",
+   "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600",
+   "sortOrder": 1
+  },
+  {
+   "id": "cmxklvg2q0001rwreusgko7ko",
+   "name": "Serums",
+   "slug": "serums",
+   "description": "Targeted, high-potency formulas that deliver active ingredients deep into your skin.",
+   "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+   "sortOrder": 2
+  },
+  {
+   "id": "cmxklvg2r0002rwreykthggx8",
+   "name": "Moisturizers",
+   "slug": "moisturizers",
+   "description": "Rich, nourishing formulas that lock in hydration and protect your skin all day.",
+   "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600",
+   "sortOrder": 3
+  }
+ ],
+ "products": [
+  {
+   "id": "cmxklvg2t0004rwreke0u3k8h",
+   "name": "Rose Clay Cleanser",
+   "slug": "rose-clay-cleanser",
+   "tagline": "Purify & soften with every wash",
+   "description": "A creamy clay cleanser infused with kaolin clay and rose hip extract that deeply purifies pores while keeping skin soft and balanced. The mild formula removes impurities, excess oil, and makeup residue without disrupting the skin's moisture barrier. Perfect for everyday use.",
+   "howToUse": "Apply a small amount to damp skin. Massage gently in circular motions for 30 seconds. Rinse with lukewarm water. Use morning and evening.",
+   "price": "449",
+   "compareAtPrice": "549",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": true,
+   "hydratingScore": 6,
+   "antiAgingScore": 0,
+   "brighteningScore": 0,
+   "acneScore": 7,
+   "darkSpotScore": 0,
+   "sensitivityScore": 8,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2n0000rwre2ct6lmhs",
+   "images": [
+    {
+     "id": "cmxklvg2t0005rwres24zdckc",
+     "productId": "cmxklvg2t0004rwreke0u3k8h",
+     "url": "https://picsum.photos/seed/rose-clay/600/600",
+     "altText": "Rose Clay Cleanser",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg2t0006rwreyvid6ogi",
+     "productId": "cmxklvg2t0004rwreke0u3k8h",
+     "name": "Kaolin Clay",
+     "benefit": "Absorbs excess oil and unclogs pores",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg2t0007rwrervaamz8h",
+     "productId": "cmxklvg2t0004rwreke0u3k8h",
+     "name": "Rose Hip Extract",
+     "benefit": "Soothes and softens skin",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg2t0008rwreedz2sg4f",
+     "productId": "cmxklvg2t0004rwreke0u3k8h",
+     "name": "Glycerin",
+     "benefit": "Maintains moisture balance",
+     "isKeyIngredient": false
+    },
+    {
+     "id": "cmxklvg2t0009rwre28icdyfh",
+     "productId": "cmxklvg2t0004rwreke0u3k8h",
+     "name": "Allantoin",
+     "benefit": "Calms and repairs skin",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg2t0004rwreke0u3k8h",
+     "concern": "ACNE"
+    },
+    {
+     "productId": "cmxklvg2t0004rwreke0u3k8h",
+     "concern": "LARGE_PORES"
+    },
+    {
+     "productId": "cmxklvg2t0004rwreke0u3k8h",
+     "concern": "OILINESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg2t0004rwreke0u3k8h",
+     "skinType": "OILY"
+    },
+    {
+     "productId": "cmxklvg2t0004rwreke0u3k8h",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg2t0004rwreke0u3k8h",
+     "skinType": "NORMAL"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2n0000rwre2ct6lmhs",
+    "name": "Cleansers",
+    "slug": "cleansers",
+    "description": "Gentle yet effective formulas that cleanse without stripping your skin's natural barrier.",
+    "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600",
+    "sortOrder": 1
+   }
+  },
+  {
+   "id": "cmxklvg2x000brwregkzpc4ww",
+   "name": "Green Tea Foam Wash",
+   "slug": "green-tea-foam-wash",
+   "tagline": "Antioxidant-rich daily cleanse",
+   "description": "A light, foaming facial cleanser packed with green tea polyphenols and niacinamide. This gentle foam effectively removes pollution, dirt, and sunscreen while delivering antioxidant protection. Leaves skin feeling fresh, clear, and bright — not tight.",
+   "howToUse": "Pump 1–2 times onto wet hands. Work into a lather and massage onto face. Rinse thoroughly. Suitable for twice-daily use.",
+   "price": "349",
+   "compareAtPrice": "399",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 5,
+   "antiAgingScore": 0,
+   "brighteningScore": 7,
+   "acneScore": 6,
+   "darkSpotScore": 0,
+   "sensitivityScore": 7,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2n0000rwre2ct6lmhs",
+   "images": [
+    {
+     "id": "cmxklvg2x000crwrenmdcjd19",
+     "productId": "cmxklvg2x000brwregkzpc4ww",
+     "url": "https://picsum.photos/seed/greentea/600/600",
+     "altText": "Green Tea Foam Wash",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg2x000drwre06bmnuya",
+     "productId": "cmxklvg2x000brwregkzpc4ww",
+     "name": "Green Tea Extract",
+     "benefit": "Fights free radicals and reduces inflammation",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg2x000erwre84p0ba62",
+     "productId": "cmxklvg2x000brwregkzpc4ww",
+     "name": "Niacinamide 2%",
+     "benefit": "Minimises pores and brightens",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg2x000frwreiq1hdutz",
+     "productId": "cmxklvg2x000brwregkzpc4ww",
+     "name": "Zinc PCA",
+     "benefit": "Controls sebum production",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg2x000brwregkzpc4ww",
+     "concern": "DULLNESS"
+    },
+    {
+     "productId": "cmxklvg2x000brwregkzpc4ww",
+     "concern": "ACNE"
+    },
+    {
+     "productId": "cmxklvg2x000brwregkzpc4ww",
+     "concern": "LARGE_PORES"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg2x000brwregkzpc4ww",
+     "skinType": "OILY"
+    },
+    {
+     "productId": "cmxklvg2x000brwregkzpc4ww",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg2x000brwregkzpc4ww",
+     "skinType": "NORMAL"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2n0000rwre2ct6lmhs",
+    "name": "Cleansers",
+    "slug": "cleansers",
+    "description": "Gentle yet effective formulas that cleanse without stripping your skin's natural barrier.",
+    "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600",
+    "sortOrder": 1
+   }
+  },
+  {
+   "id": "cmxklvg2z000hrwreq7hv4k3j",
+   "name": "Micellar Cleansing Water",
+   "slug": "micellar-cleansing-water",
+   "tagline": "No-rinse gentle makeup remover",
+   "description": "Effortlessly dissolves makeup, SPF, and impurities with the power of micelles — tiny oil molecules suspended in soft water. No harsh rubbing required. Ideal as a first cleanse or a stand-alone cleanser on lazy days. Fragrance-free and safe for contact lens wearers.",
+   "howToUse": "Soak a cotton pad and hold against eyes/face for 10 seconds. Wipe gently. No rinsing required. Follow with your regular cleanser for a double cleanse.",
+   "price": "399",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 5,
+   "antiAgingScore": 0,
+   "brighteningScore": 0,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 10,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2n0000rwre2ct6lmhs",
+   "images": [
+    {
+     "id": "cmxklvg2z000irwrexy3s0whe",
+     "productId": "cmxklvg2z000hrwreq7hv4k3j",
+     "url": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800",
+     "altText": "Micellar Cleansing Water",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg2z000jrwre0tzlww69",
+     "productId": "cmxklvg2z000hrwreq7hv4k3j",
+     "name": "Micellar Water Complex",
+     "benefit": "Gently lifts makeup and impurities",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg2z000krwrei62ea0r3",
+     "productId": "cmxklvg2z000hrwreq7hv4k3j",
+     "name": "Panthenol (Vit B5)",
+     "benefit": "Soothes and hydrates skin",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg2z000lrwrecbpvu1sa",
+     "productId": "cmxklvg2z000hrwreq7hv4k3j",
+     "name": "Aloe Vera",
+     "benefit": "Calms irritation",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg2z000hrwreq7hv4k3j",
+     "concern": "SENSITIVITY"
+    },
+    {
+     "productId": "cmxklvg2z000hrwreq7hv4k3j",
+     "concern": "DRYNESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg2z000hrwreq7hv4k3j",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg2z000hrwreq7hv4k3j",
+     "skinType": "SENSITIVE"
+    },
+    {
+     "productId": "cmxklvg2z000hrwreq7hv4k3j",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg2z000hrwreq7hv4k3j",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2n0000rwre2ct6lmhs",
+    "name": "Cleansers",
+    "slug": "cleansers",
+    "description": "Gentle yet effective formulas that cleanse without stripping your skin's natural barrier.",
+    "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600",
+    "sortOrder": 1
+   }
+  },
+  {
+   "id": "cmxklvg31000nrwrebkkb8lpf",
+   "name": "Oil Cleansing Balm",
+   "slug": "oil-cleansing-balm",
+   "tagline": "Melt away the day, beautifully",
+   "description": "A rich, buttery cleansing balm that transforms into a silky oil on contact with skin. It melts away stubborn SPF, long-wear makeup, and deep-seated impurities without stripping. Formulated with moringa and jojoba oils, it leaves skin nourished, never greasy.",
+   "howToUse": "Scoop a small amount with the spatula. Massage onto dry skin in circular motions for 60 seconds. Add water to emulsify to a milky texture. Rinse or tissue off. Use as a first cleanse.",
+   "price": "649",
+   "compareAtPrice": "799",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": true,
+   "hydratingScore": 8,
+   "antiAgingScore": 5,
+   "brighteningScore": 0,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 7,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2n0000rwre2ct6lmhs",
+   "images": [
+    {
+     "id": "cmxklvg31000orwreffj5uywq",
+     "productId": "cmxklvg31000nrwrebkkb8lpf",
+     "url": "https://picsum.photos/seed/oilbalm/600/600",
+     "altText": "Oil Cleansing Balm",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg31000prwretcp9owrw",
+     "productId": "cmxklvg31000nrwrebkkb8lpf",
+     "name": "Moringa Seed Oil",
+     "benefit": "Purifies and nourishes simultaneously",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg31000qrwre4pbq1b8m",
+     "productId": "cmxklvg31000nrwrebkkb8lpf",
+     "name": "Jojoba Oil",
+     "benefit": "Balances skin's natural oil production",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg31000rrwrejgh1dgqv",
+     "productId": "cmxklvg31000nrwrebkkb8lpf",
+     "name": "Shea Butter",
+     "benefit": "Deeply moisturises skin",
+     "isKeyIngredient": false
+    },
+    {
+     "id": "cmxklvg31000srwre04ofjrqa",
+     "productId": "cmxklvg31000nrwrebkkb8lpf",
+     "name": "Vitamin E",
+     "benefit": "Protects against oxidative stress",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg31000nrwrebkkb8lpf",
+     "concern": "DRYNESS"
+    },
+    {
+     "productId": "cmxklvg31000nrwrebkkb8lpf",
+     "concern": "UNEVEN_TEXTURE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg31000nrwrebkkb8lpf",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg31000nrwrebkkb8lpf",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg31000nrwrebkkb8lpf",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2n0000rwre2ct6lmhs",
+    "name": "Cleansers",
+    "slug": "cleansers",
+    "description": "Gentle yet effective formulas that cleanse without stripping your skin's natural barrier.",
+    "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600",
+    "sortOrder": 1
+   }
+  },
+  {
+   "id": "cmxklvg33000urwrexyv1gy8z",
+   "name": "Turmeric Brightening Wash",
+   "slug": "turmeric-brightening-wash",
+   "tagline": "Ancient glow in every drop",
+   "description": "Harnessing the centuries-old power of turmeric, this brightening face wash delivers a natural golden glow. Enriched with wild turmeric root, vitamin C, and saffron extract, it gently exfoliates dull cells to reveal a visibly brighter, more even complexion with continued use.",
+   "howToUse": "Wet face. Apply a pea-sized amount. Massage for 1 minute. Rinse well. Use once daily, preferably in the morning. A slight yellow tint is normal.",
+   "price": "379",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 4,
+   "antiAgingScore": 0,
+   "brighteningScore": 9,
+   "acneScore": 0,
+   "darkSpotScore": 7,
+   "sensitivityScore": 6,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2n0000rwre2ct6lmhs",
+   "images": [
+    {
+     "id": "cmxklvg33000vrwreofghuxoo",
+     "productId": "cmxklvg33000urwrexyv1gy8z",
+     "url": "https://picsum.photos/seed/turmeric/600/600",
+     "altText": "Turmeric Brightening Wash",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg33000wrwre8txxfdn9",
+     "productId": "cmxklvg33000urwrexyv1gy8z",
+     "name": "Wild Turmeric Root",
+     "benefit": "Brightens and reduces hyperpigmentation",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg33000xrwrej3a5zgl3",
+     "productId": "cmxklvg33000urwrexyv1gy8z",
+     "name": "Vitamin C (Ascorbic Acid)",
+     "benefit": "Evens skin tone and boosts radiance",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg33000yrwrej1h2pil5",
+     "productId": "cmxklvg33000urwrexyv1gy8z",
+     "name": "Saffron Extract",
+     "benefit": "Adds luminosity and glow",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg33000urwrexyv1gy8z",
+     "concern": "DULLNESS"
+    },
+    {
+     "productId": "cmxklvg33000urwrexyv1gy8z",
+     "concern": "DARK_SPOTS"
+    },
+    {
+     "productId": "cmxklvg33000urwrexyv1gy8z",
+     "concern": "HYPERPIGMENTATION"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg33000urwrexyv1gy8z",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg33000urwrexyv1gy8z",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg33000urwrexyv1gy8z",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2n0000rwre2ct6lmhs",
+    "name": "Cleansers",
+    "slug": "cleansers",
+    "description": "Gentle yet effective formulas that cleanse without stripping your skin's natural barrier.",
+    "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600",
+    "sortOrder": 1
+   }
+  },
+  {
+   "id": "cmxklvg340010rwreupovylh3",
+   "name": "Neem Purifying Cleanser",
+   "slug": "neem-purifying-cleanser",
+   "tagline": "Nature's answer to breakouts",
+   "description": "A targeted cleanser for acne-prone skin formulated with neem leaf extract, tea tree oil, and salicylic acid. This triple-action formula unclogs pores, controls oil, and fights acne-causing bacteria — without over-drying. Best for oily and breakout-prone skin.",
+   "howToUse": "Massage onto wet skin for 45 seconds. Rinse thoroughly. Start with once daily. If well-tolerated, use twice daily. Avoid contact with eyes.",
+   "price": "329",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 0,
+   "antiAgingScore": 0,
+   "brighteningScore": 5,
+   "acneScore": 10,
+   "darkSpotScore": 0,
+   "sensitivityScore": 4,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": true,
+   "categoryId": "cmxklvg2n0000rwre2ct6lmhs",
+   "images": [
+    {
+     "id": "cmxklvg340011rwreatkizfnq",
+     "productId": "cmxklvg340010rwreupovylh3",
+     "url": "https://picsum.photos/seed/neem/600/600",
+     "altText": "Neem Purifying Cleanser",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg340012rwrejuuhxb0h",
+     "productId": "cmxklvg340010rwreupovylh3",
+     "name": "Neem Leaf Extract",
+     "benefit": "Antibacterial, fights acne-causing bacteria",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg340013rwrecogdp5e3",
+     "productId": "cmxklvg340010rwreupovylh3",
+     "name": "Tea Tree Oil",
+     "benefit": "Natural antiseptic and anti-inflammatory",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg340014rwrez0ajd4b2",
+     "productId": "cmxklvg340010rwreupovylh3",
+     "name": "Salicylic Acid 0.5%",
+     "benefit": "Exfoliates inside pores to prevent blackheads",
+     "isKeyIngredient": true
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg340010rwreupovylh3",
+     "concern": "ACNE"
+    },
+    {
+     "productId": "cmxklvg340010rwreupovylh3",
+     "concern": "LARGE_PORES"
+    },
+    {
+     "productId": "cmxklvg340010rwreupovylh3",
+     "concern": "OILINESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg340010rwreupovylh3",
+     "skinType": "OILY"
+    },
+    {
+     "productId": "cmxklvg340010rwreupovylh3",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2n0000rwre2ct6lmhs",
+    "name": "Cleansers",
+    "slug": "cleansers",
+    "description": "Gentle yet effective formulas that cleanse without stripping your skin's natural barrier.",
+    "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600",
+    "sortOrder": 1
+   }
+  },
+  {
+   "id": "cmxklvg360016rwre3mo51jw2",
+   "name": "Gentle Milk Cleanser",
+   "slug": "gentle-milk-cleanser",
+   "tagline": "Whisper-soft cleanse for delicate skin",
+   "description": "A milky, non-foaming cleanser designed for dry and sensitive skin types. Infused with oat milk, chamomile, and ceramides, it cleanses without any stripping sensation. Leaves skin comfortable, supple, and calm. Dermatologist-tested, fragrance-free.",
+   "howToUse": "Apply to dry or slightly damp skin. Massage gently. Rinse with lukewarm water or remove with a warm damp cloth. Use morning and evening.",
+   "price": "479",
+   "compareAtPrice": "549",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 9,
+   "antiAgingScore": 0,
+   "brighteningScore": 0,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 10,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2n0000rwre2ct6lmhs",
+   "images": [
+    {
+     "id": "cmxklvg360017rwrebjulyz4z",
+     "productId": "cmxklvg360016rwre3mo51jw2",
+     "url": "https://picsum.photos/seed/milkclean/600/600",
+     "altText": "Gentle Milk Cleanser",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg360018rwreoo4mrmtf",
+     "productId": "cmxklvg360016rwre3mo51jw2",
+     "name": "Oat Milk",
+     "benefit": "Soothes and strengthens sensitive skin",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg360019rwrey5m4g3ba",
+     "productId": "cmxklvg360016rwre3mo51jw2",
+     "name": "Chamomile Extract",
+     "benefit": "Calms redness and irritation",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg36001arwreetvgnmfg",
+     "productId": "cmxklvg360016rwre3mo51jw2",
+     "name": "Ceramide NP",
+     "benefit": "Restores and reinforces skin barrier",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg36001brwrehvsadc88",
+     "productId": "cmxklvg360016rwre3mo51jw2",
+     "name": "Glycerin",
+     "benefit": "Humectant that attracts moisture",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg360016rwre3mo51jw2",
+     "concern": "DRYNESS"
+    },
+    {
+     "productId": "cmxklvg360016rwre3mo51jw2",
+     "concern": "SENSITIVITY"
+    },
+    {
+     "productId": "cmxklvg360016rwre3mo51jw2",
+     "concern": "UNEVEN_TEXTURE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg360016rwre3mo51jw2",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg360016rwre3mo51jw2",
+     "skinType": "SENSITIVE"
+    },
+    {
+     "productId": "cmxklvg360016rwre3mo51jw2",
+     "skinType": "NORMAL"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2n0000rwre2ct6lmhs",
+    "name": "Cleansers",
+    "slug": "cleansers",
+    "description": "Gentle yet effective formulas that cleanse without stripping your skin's natural barrier.",
+    "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600",
+    "sortOrder": 1
+   }
+  },
+  {
+   "id": "cmxklvg37001drwre6u4sim2e",
+   "name": "Charcoal Pore Cleanser",
+   "slug": "charcoal-pore-cleanser",
+   "tagline": "Deep clean, visible results",
+   "description": "Activated charcoal meets willow bark extract in this deep-pore cleansing gel. Like a magnet for impurities, the charcoal draws out blackheads, excess sebum, and pollution particles. Willow bark (nature's BHA) provides gentle chemical exfoliation to keep pores visibly cleaner.",
+   "howToUse": "Pump onto wet hands. Massage onto face avoiding eye area. Leave on for 30 seconds for a deeper clean. Rinse well. Use 2–3 times a week.",
+   "price": "419",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 0,
+   "antiAgingScore": 0,
+   "brighteningScore": 6,
+   "acneScore": 8,
+   "darkSpotScore": 0,
+   "sensitivityScore": 5,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": true,
+   "categoryId": "cmxklvg2n0000rwre2ct6lmhs",
+   "images": [
+    {
+     "id": "cmxklvg37001erwrentctol9i",
+     "productId": "cmxklvg37001drwre6u4sim2e",
+     "url": "https://picsum.photos/seed/charcoal/600/600",
+     "altText": "Charcoal Pore Cleanser",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg38001frwrec0omtaiq",
+     "productId": "cmxklvg37001drwre6u4sim2e",
+     "name": "Activated Charcoal",
+     "benefit": "Draws out deep-seated impurities and toxins",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg38001grwre0p1rveyu",
+     "productId": "cmxklvg37001drwre6u4sim2e",
+     "name": "Willow Bark Extract",
+     "benefit": "Natural salicylate that exfoliates and clarifies",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg38001hrwrel79v6z2n",
+     "productId": "cmxklvg37001drwre6u4sim2e",
+     "name": "Zinc Oxide",
+     "benefit": "Mattifies and soothes",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg37001drwre6u4sim2e",
+     "concern": "ACNE"
+    },
+    {
+     "productId": "cmxklvg37001drwre6u4sim2e",
+     "concern": "LARGE_PORES"
+    },
+    {
+     "productId": "cmxklvg37001drwre6u4sim2e",
+     "concern": "OILINESS"
+    },
+    {
+     "productId": "cmxklvg37001drwre6u4sim2e",
+     "concern": "UNEVEN_TEXTURE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg37001drwre6u4sim2e",
+     "skinType": "OILY"
+    },
+    {
+     "productId": "cmxklvg37001drwre6u4sim2e",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2n0000rwre2ct6lmhs",
+    "name": "Cleansers",
+    "slug": "cleansers",
+    "description": "Gentle yet effective formulas that cleanse without stripping your skin's natural barrier.",
+    "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600",
+    "sortOrder": 1
+   }
+  },
+  {
+   "id": "cmxklvg3a001jrwret2sa572z",
+   "name": "Aloe Soothing Gel Wash",
+   "slug": "aloe-soothing-gel-wash",
+   "tagline": "Cool, calm, and collected skin",
+   "description": "A refreshing gel-formula cleanser that soothes as it cleanses. With 70% pure aloe vera, cucumber extract, and hyaluronic acid, this wash provides instant cooling relief to stressed, sunburned, or reactive skin. Redness visibly reduces with regular use.",
+   "howToUse": "Apply to wet skin. Gently massage and rinse. Suitable for morning and night. Refrigerate for an extra cooling effect in summer.",
+   "price": "349",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 8,
+   "antiAgingScore": 0,
+   "brighteningScore": 0,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 10,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2n0000rwre2ct6lmhs",
+   "images": [
+    {
+     "id": "cmxklvg3a001krwree8xwi8rn",
+     "productId": "cmxklvg3a001jrwret2sa572z",
+     "url": "https://picsum.photos/seed/aloegel/600/600",
+     "altText": "Aloe Soothing Gel Wash",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3a001lrwrejbskzeh7",
+     "productId": "cmxklvg3a001jrwret2sa572z",
+     "name": "Aloe Vera (70%)",
+     "benefit": "Intensely soothes, hydrates, and heals",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3a001mrwreg8xjpitr",
+     "productId": "cmxklvg3a001jrwret2sa572z",
+     "name": "Cucumber Extract",
+     "benefit": "Cooling, anti-inflammatory properties",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3a001nrwrewmbhyml7",
+     "productId": "cmxklvg3a001jrwret2sa572z",
+     "name": "Hyaluronic Acid",
+     "benefit": "Locks in moisture during cleansing",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3a001jrwret2sa572z",
+     "concern": "SENSITIVITY"
+    },
+    {
+     "productId": "cmxklvg3a001jrwret2sa572z",
+     "concern": "DRYNESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3a001jrwret2sa572z",
+     "skinType": "SENSITIVE"
+    },
+    {
+     "productId": "cmxklvg3a001jrwret2sa572z",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3a001jrwret2sa572z",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg3a001jrwret2sa572z",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2n0000rwre2ct6lmhs",
+    "name": "Cleansers",
+    "slug": "cleansers",
+    "description": "Gentle yet effective formulas that cleanse without stripping your skin's natural barrier.",
+    "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600",
+    "sortOrder": 1
+   }
+  },
+  {
+   "id": "cmxklvg3c001prwre115g14ri",
+   "name": "Rice Water Brightening Cleanser",
+   "slug": "rice-water-brightening-cleanser",
+   "tagline": "K-beauty wisdom, Indian skin",
+   "description": "Inspired by centuries of Japanese beauty rituals, this milky cleanser harnesses fermented rice water to brighten and smooth. Rich in vitamins B1, B3, C, and minerals, rice water gently resurfaces skin over time. Paired with licorice root extract for a luminous, even tone.",
+   "howToUse": "Pump 2 times onto damp skin. Massage for 60 seconds to allow the rice water actives to work. Rinse with lukewarm water. Use morning and evening.",
+   "price": "429",
+   "compareAtPrice": "499",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 7,
+   "antiAgingScore": 0,
+   "brighteningScore": 8,
+   "acneScore": 0,
+   "darkSpotScore": 6,
+   "sensitivityScore": 8,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2n0000rwre2ct6lmhs",
+   "images": [
+    {
+     "id": "cmxklvg3c001qrwreaa3t7xcc",
+     "productId": "cmxklvg3c001prwre115g14ri",
+     "url": "https://picsum.photos/seed/ricewater/600/600",
+     "altText": "Rice Water Brightening Cleanser",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3c001rrwre2l4nnw9b",
+     "productId": "cmxklvg3c001prwre115g14ri",
+     "name": "Fermented Rice Water",
+     "benefit": "Brightens, softens and evens skin tone",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3c001srwreq1yfrsda",
+     "productId": "cmxklvg3c001prwre115g14ri",
+     "name": "Licorice Root Extract",
+     "benefit": "Fades dark spots and hyperpigmentation",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3c001trwrepbw4ylii",
+     "productId": "cmxklvg3c001prwre115g14ri",
+     "name": "Inositol",
+     "benefit": "Improves skin elasticity and texture",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3c001prwre115g14ri",
+     "concern": "DULLNESS"
+    },
+    {
+     "productId": "cmxklvg3c001prwre115g14ri",
+     "concern": "DARK_SPOTS"
+    },
+    {
+     "productId": "cmxklvg3c001prwre115g14ri",
+     "concern": "UNEVEN_TEXTURE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3c001prwre115g14ri",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg3c001prwre115g14ri",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3c001prwre115g14ri",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg3c001prwre115g14ri",
+     "skinType": "SENSITIVE"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2n0000rwre2ct6lmhs",
+    "name": "Cleansers",
+    "slug": "cleansers",
+    "description": "Gentle yet effective formulas that cleanse without stripping your skin's natural barrier.",
+    "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600",
+    "sortOrder": 1
+   }
+  },
+  {
+   "id": "cmxklvg3d001vrwreb2tbjpv1",
+   "name": "Rosehip Glow Serum",
+   "slug": "rosehip-glow-serum",
+   "tagline": "Your daily dose of radiance",
+   "description": "Cold-pressed rosehip seed oil meets vitamin C in this brightening serum powerhouse. Naturally rich in trans-retinoic acid (provitamin A), rosehip visibly reduces fine lines, scars, and dark spots over time. The added vitamin C complex accelerates brightening for a glow you'll notice in two weeks.",
+   "howToUse": "Apply 3–4 drops to clean skin morning and evening. Gently press into skin. Follow with moisturiser. Use SPF in the morning.",
+   "price": "849",
+   "compareAtPrice": "999",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": true,
+   "hydratingScore": 7,
+   "antiAgingScore": 8,
+   "brighteningScore": 9,
+   "acneScore": 0,
+   "darkSpotScore": 8,
+   "sensitivityScore": 7,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2q0001rwreusgko7ko",
+   "images": [
+    {
+     "id": "cmxklvg3d001wrwre2txrslth",
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "url": "https://picsum.photos/seed/rosehip/600/600",
+     "altText": "Rosehip Glow Serum",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3e001xrwre2hydikqh",
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "name": "Rosehip Seed Oil",
+     "benefit": "Rich in vitamin A, C, E — brightens and repairs",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3e001yrwrecjalcxki",
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "name": "Vitamin C (15%)",
+     "benefit": "Powerful antioxidant, fades pigmentation",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3e001zrwree0k14cc0",
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "name": "Sea Buckthorn",
+     "benefit": "Boosts collagen and skin radiance",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "concern": "DARK_SPOTS"
+    },
+    {
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "concern": "DULLNESS"
+    },
+    {
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "concern": "FINE_LINES"
+    },
+    {
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "concern": "UNEVEN_TEXTURE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg3d001vrwreb2tbjpv1",
+     "skinType": "SENSITIVE"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2q0001rwreusgko7ko",
+    "name": "Serums",
+    "slug": "serums",
+    "description": "Targeted, high-potency formulas that deliver active ingredients deep into your skin.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+    "sortOrder": 2
+   }
+  },
+  {
+   "id": "cmxklvg3g0021rwreicvqoy35",
+   "name": "Hyaluronic Hydra Serum",
+   "slug": "hyaluronic-hydra-serum",
+   "tagline": "Quench your skin's deepest thirst",
+   "description": "A multi-molecular weight hyaluronic acid serum that hydrates at every layer of the skin. The three sizes of HA molecules work in unison — large molecules form a moisture shield on the surface, mid-size ones plump the mid-layers, and small molecules penetrate deeply to hydrate from within. Plumped, dewy skin from day one.",
+   "howToUse": "Apply 4–5 drops to damp skin before moisturiser. Applying on damp skin enhances absorption. Layer morning and night for maximum plumping.",
+   "price": "799",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": true,
+   "hydratingScore": 10,
+   "antiAgingScore": 7,
+   "brighteningScore": 0,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 9,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2q0001rwreusgko7ko",
+   "images": [
+    {
+     "id": "cmxklvg3g0022rwreku8bies3",
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "url": "https://picsum.photos/seed/hyaluronic/600/600",
+     "altText": "Hyaluronic Hydra Serum",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3g0023rwreo0hmlc0s",
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "name": "Hyaluronic Acid (3 weights)",
+     "benefit": "Hydrates all layers of skin simultaneously",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3g0024rwretuad653x",
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "name": "Sodium Hyaluronate",
+     "benefit": "Penetrates deeper than standard HA",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3g0025rwrelidy3g7y",
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "name": "Panthenol",
+     "benefit": "Soothes and improves skin elasticity",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "concern": "DRYNESS"
+    },
+    {
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "concern": "FINE_LINES"
+    },
+    {
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "concern": "UNEVEN_TEXTURE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "skinType": "SENSITIVE"
+    },
+    {
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg3g0021rwreicvqoy35",
+     "skinType": "OILY"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2q0001rwreusgko7ko",
+    "name": "Serums",
+    "slug": "serums",
+    "description": "Targeted, high-potency formulas that deliver active ingredients deep into your skin.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+    "sortOrder": 2
+   }
+  },
+  {
+   "id": "cmxklvg3i0027rwrekr33qiit",
+   "name": "Niacinamide Pore Serum",
+   "slug": "niacinamide-pore-serum",
+   "tagline": "Fewer pores. Less oil. More you.",
+   "description": "10% niacinamide with zinc PCA — the gold-standard duo for minimising pores, controlling oil, and fading blemish marks. This lightweight water-based serum absorbs instantly with zero residue. After 4 weeks of consistent use, expect visibly tighter pores, balanced sebum, and a smoother canvas.",
+   "howToUse": "After cleansing, apply 2–3 drops to face and neck. Let absorb for 30 seconds before layering other products. Morning and night.",
+   "price": "699",
+   "compareAtPrice": "849",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 0,
+   "antiAgingScore": 0,
+   "brighteningScore": 8,
+   "acneScore": 7,
+   "darkSpotScore": 8,
+   "sensitivityScore": 8,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2q0001rwreusgko7ko",
+   "images": [
+    {
+     "id": "cmxklvg3i0028rwrei4ph3qij",
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "url": "https://picsum.photos/seed/niacinamide/600/600",
+     "altText": "Niacinamide Pore Serum",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3i0029rwreysfg0bpw",
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "name": "Niacinamide 10%",
+     "benefit": "Minimises pores, fades marks, controls oil",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3i002arwre3w9oadcb",
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "name": "Zinc PCA",
+     "benefit": "Regulates sebum production",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3i002brwre43rlcyhn",
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "name": "Tasmanian Pepper Fruit",
+     "benefit": "Soothes and reduces redness",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "concern": "LARGE_PORES"
+    },
+    {
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "concern": "OILINESS"
+    },
+    {
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "concern": "ACNE"
+    },
+    {
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "concern": "DARK_SPOTS"
+    },
+    {
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "concern": "DULLNESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "skinType": "OILY"
+    },
+    {
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg3i0027rwrekr33qiit",
+     "skinType": "NORMAL"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2q0001rwreusgko7ko",
+    "name": "Serums",
+    "slug": "serums",
+    "description": "Targeted, high-potency formulas that deliver active ingredients deep into your skin.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+    "sortOrder": 2
+   }
+  },
+  {
+   "id": "cmxklvg3j002drwre3kilbfo8",
+   "name": "Retinol Renewal Serum",
+   "slug": "retinol-renewal-serum",
+   "tagline": "Turn back the clock, naturally",
+   "description": "A stabilised 0.3% retinol serum in a skin-soothing base of squalane and centella asiatica. Retinol is the most clinically proven anti-aging ingredient. This formulation buffers retinol for reduced irritation, making it suitable for retinol beginners. Expect smoother skin, softer fine lines, and improved texture in 8 weeks.",
+   "howToUse": "PM only. Apply 2–3 drops after cleansing. Start with 2 nights per week. Increase to nightly once your skin adjusts. Always wear SPF the next morning.",
+   "price": "1199",
+   "compareAtPrice": "1399",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 0,
+   "antiAgingScore": 10,
+   "brighteningScore": 7,
+   "acneScore": 0,
+   "darkSpotScore": 7,
+   "sensitivityScore": 4,
+   "hasFragrance": false,
+   "hasRetinol": true,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2q0001rwreusgko7ko",
+   "images": [
+    {
+     "id": "cmxklvg3k002erwrebsuvowja",
+     "productId": "cmxklvg3j002drwre3kilbfo8",
+     "url": "https://picsum.photos/seed/retinol/600/600",
+     "altText": "Retinol Renewal Serum",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3k002frwreplnby0f1",
+     "productId": "cmxklvg3j002drwre3kilbfo8",
+     "name": "Retinol 0.3%",
+     "benefit": "Stimulates collagen, reduces wrinkles",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3k002grwredozxt5ip",
+     "productId": "cmxklvg3j002drwre3kilbfo8",
+     "name": "Squalane",
+     "benefit": "Buffers retinol, prevents dryness",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3k002hrwreuzlotzn1",
+     "productId": "cmxklvg3j002drwre3kilbfo8",
+     "name": "Centella Asiatica",
+     "benefit": "Calms retinol-induced sensitivity",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3j002drwre3kilbfo8",
+     "concern": "FINE_LINES"
+    },
+    {
+     "productId": "cmxklvg3j002drwre3kilbfo8",
+     "concern": "UNEVEN_TEXTURE"
+    },
+    {
+     "productId": "cmxklvg3j002drwre3kilbfo8",
+     "concern": "DARK_SPOTS"
+    },
+    {
+     "productId": "cmxklvg3j002drwre3kilbfo8",
+     "concern": "DULLNESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3j002drwre3kilbfo8",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg3j002drwre3kilbfo8",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3j002drwre3kilbfo8",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2q0001rwreusgko7ko",
+    "name": "Serums",
+    "slug": "serums",
+    "description": "Targeted, high-potency formulas that deliver active ingredients deep into your skin.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+    "sortOrder": 2
+   }
+  },
+  {
+   "id": "cmxklvg3l002jrwrej1lu2kk8",
+   "name": "Bakuchiol Youth Serum",
+   "slug": "bakuchiol-youth-serum",
+   "tagline": "Retinol results, zero irritation",
+   "description": "Bakuchiol, the plant-derived retinol alternative from babchi seeds, delivers retinol-like anti-aging results without the irritation. Safe during pregnancy, safe for sensitive skin, and safe to use in the morning. This serum combines 1% bakuchiol with sea kelp extract and peptides for comprehensive rejuvenation.",
+   "howToUse": "Apply 3–4 drops morning and evening. Suitable for all skin types including pregnant skin. Can be layered with most actives.",
+   "price": "999",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": true,
+   "hydratingScore": 7,
+   "antiAgingScore": 8,
+   "brighteningScore": 6,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 9,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2q0001rwreusgko7ko",
+   "images": [
+    {
+     "id": "cmxklvg3l002krwre7hy4twoj",
+     "productId": "cmxklvg3l002jrwrej1lu2kk8",
+     "url": "https://picsum.photos/seed/bakuchiol/600/600",
+     "altText": "Bakuchiol Youth Serum",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3l002lrwre11koqz2q",
+     "productId": "cmxklvg3l002jrwrej1lu2kk8",
+     "name": "Bakuchiol 1%",
+     "benefit": "Plant retinol alternative, no irritation",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3l002mrwre4kmw7zcd",
+     "productId": "cmxklvg3l002jrwrej1lu2kk8",
+     "name": "Peptide Complex",
+     "benefit": "Stimulates collagen and firms skin",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3l002nrwrelb9m4eqe",
+     "productId": "cmxklvg3l002jrwrej1lu2kk8",
+     "name": "Sea Kelp Extract",
+     "benefit": "Boosts hydration and skin elasticity",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3l002jrwrej1lu2kk8",
+     "concern": "FINE_LINES"
+    },
+    {
+     "productId": "cmxklvg3l002jrwrej1lu2kk8",
+     "concern": "DULLNESS"
+    },
+    {
+     "productId": "cmxklvg3l002jrwrej1lu2kk8",
+     "concern": "UNEVEN_TEXTURE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3l002jrwrej1lu2kk8",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3l002jrwrej1lu2kk8",
+     "skinType": "SENSITIVE"
+    },
+    {
+     "productId": "cmxklvg3l002jrwrej1lu2kk8",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg3l002jrwrej1lu2kk8",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2q0001rwreusgko7ko",
+    "name": "Serums",
+    "slug": "serums",
+    "description": "Targeted, high-potency formulas that deliver active ingredients deep into your skin.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+    "sortOrder": 2
+   }
+  },
+  {
+   "id": "cmxklvg3m002prwreafjtghyj",
+   "name": "Kojic Acid Dark Spot Serum",
+   "slug": "kojic-acid-dark-spot-serum",
+   "tagline": "Fade spots, reveal flawless skin",
+   "description": "A targeted treatment for stubborn dark spots, post-acne marks, and melasma. Kojic acid inhibits melanin production at the source while alpha arbutin and tranexamic acid work synergistically to fade existing pigmentation. Results visible in 3–4 weeks with consistent use.",
+   "howToUse": "After cleansing and toning, apply 2–3 drops only to areas of concern. Follow with moisturiser. PM use recommended. Always wear SPF during the day.",
+   "price": "879",
+   "compareAtPrice": "999",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 0,
+   "antiAgingScore": 0,
+   "brighteningScore": 9,
+   "acneScore": 0,
+   "darkSpotScore": 10,
+   "sensitivityScore": 6,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": true,
+   "categoryId": "cmxklvg2q0001rwreusgko7ko",
+   "images": [
+    {
+     "id": "cmxklvg3m002qrwre9aucj98x",
+     "productId": "cmxklvg3m002prwreafjtghyj",
+     "url": "https://picsum.photos/seed/kojicacid/600/600",
+     "altText": "Kojic Acid Dark Spot Serum",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3m002rrwreeyuk9z0p",
+     "productId": "cmxklvg3m002prwreafjtghyj",
+     "name": "Kojic Acid 2%",
+     "benefit": "Inhibits melanin production for even tone",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3m002srwre27tmz8tz",
+     "productId": "cmxklvg3m002prwreafjtghyj",
+     "name": "Alpha Arbutin 2%",
+     "benefit": "Fades dark spots without irritation",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3m002trwree4fo6ebv",
+     "productId": "cmxklvg3m002prwreafjtghyj",
+     "name": "Tranexamic Acid 3%",
+     "benefit": "Targets melasma and deep pigmentation",
+     "isKeyIngredient": true
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3m002prwreafjtghyj",
+     "concern": "DARK_SPOTS"
+    },
+    {
+     "productId": "cmxklvg3m002prwreafjtghyj",
+     "concern": "HYPERPIGMENTATION"
+    },
+    {
+     "productId": "cmxklvg3m002prwreafjtghyj",
+     "concern": "DULLNESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3m002prwreafjtghyj",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg3m002prwreafjtghyj",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3m002prwreafjtghyj",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg3m002prwreafjtghyj",
+     "skinType": "OILY"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2q0001rwreusgko7ko",
+    "name": "Serums",
+    "slug": "serums",
+    "description": "Targeted, high-potency formulas that deliver active ingredients deep into your skin.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+    "sortOrder": 2
+   }
+  },
+  {
+   "id": "cmxklvg3n002vrwrer0gks94r",
+   "name": "Peptide Firming Serum",
+   "slug": "peptide-firming-serum",
+   "tagline": "Lift, firm, glow — at any age",
+   "description": "A luxurious firming serum powered by five clinically proven peptides that signal your skin to produce more collagen and elastin. The result: visibly firmer, bouncier skin with reduced sagging and softened lines. Rich with ceramides and squalane for simultaneous intense hydration.",
+   "howToUse": "Warm 3–4 drops between fingertips. Press gently into skin using upward motions — neck, jaw, cheeks, forehead. Follow with moisturiser. Morning and evening.",
+   "price": "1349",
+   "compareAtPrice": "1599",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 8,
+   "antiAgingScore": 10,
+   "brighteningScore": 5,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 9,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2q0001rwreusgko7ko",
+   "images": [
+    {
+     "id": "cmxklvg3n002wrwre722nqq46",
+     "productId": "cmxklvg3n002vrwrer0gks94r",
+     "url": "https://picsum.photos/seed/peptide/600/600",
+     "altText": "Peptide Firming Serum",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3n002xrwref8cqyd0t",
+     "productId": "cmxklvg3n002vrwrer0gks94r",
+     "name": "Matrixyl 3000",
+     "benefit": "Clinically proven to reduce wrinkle depth by 45%",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3n002yrwreffueum30",
+     "productId": "cmxklvg3n002vrwrer0gks94r",
+     "name": "Argireline (Acetyl Hexapeptide-3)",
+     "benefit": "Relaxes expression lines",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3n002zrwreq6l70d19",
+     "productId": "cmxklvg3n002vrwrer0gks94r",
+     "name": "Ceramide Complex",
+     "benefit": "Restores and strengthens skin barrier",
+     "isKeyIngredient": false
+    },
+    {
+     "id": "cmxklvg3n0030rwresax2ikp2",
+     "productId": "cmxklvg3n002vrwrer0gks94r",
+     "name": "Squalane",
+     "benefit": "Emollient that mimics skin's natural oils",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3n002vrwrer0gks94r",
+     "concern": "FINE_LINES"
+    },
+    {
+     "productId": "cmxklvg3n002vrwrer0gks94r",
+     "concern": "DRYNESS"
+    },
+    {
+     "productId": "cmxklvg3n002vrwrer0gks94r",
+     "concern": "UNEVEN_TEXTURE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3n002vrwrer0gks94r",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3n002vrwrer0gks94r",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg3n002vrwrer0gks94r",
+     "skinType": "SENSITIVE"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2q0001rwreusgko7ko",
+    "name": "Serums",
+    "slug": "serums",
+    "description": "Targeted, high-potency formulas that deliver active ingredients deep into your skin.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+    "sortOrder": 2
+   }
+  },
+  {
+   "id": "cmxklvg3p0032rwrezkjsjf09",
+   "name": "Tea Tree Blemish Serum",
+   "slug": "tea-tree-blemish-serum",
+   "tagline": "Spot treatment that actually works",
+   "description": "A fast-acting blemish serum combining 5% tea tree oil, salicylic acid, and willow bark for a triple-threat approach to acne. Use it as a targeted spot treatment on emerging pimples or as an all-over preventive treatment for chronic breakout-prone skin. Dries clear.",
+   "howToUse": "For spot treatment: apply 1 drop directly to blemish 2–3 times daily. For all-over use: apply a thin layer to acne-prone areas after cleansing. Do not apply to broken skin.",
+   "price": "599",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 0,
+   "antiAgingScore": 0,
+   "brighteningScore": 4,
+   "acneScore": 10,
+   "darkSpotScore": 0,
+   "sensitivityScore": 5,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": true,
+   "categoryId": "cmxklvg2q0001rwreusgko7ko",
+   "images": [
+    {
+     "id": "cmxklvg3p0033rwreeek5phvg",
+     "productId": "cmxklvg3p0032rwrezkjsjf09",
+     "url": "https://picsum.photos/seed/teatree/600/600",
+     "altText": "Tea Tree Blemish Serum",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3p0034rwred5rlr4lq",
+     "productId": "cmxklvg3p0032rwrezkjsjf09",
+     "name": "Tea Tree Oil 5%",
+     "benefit": "Kills acne-causing bacteria naturally",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3p0035rwremdi0ebaw",
+     "productId": "cmxklvg3p0032rwrezkjsjf09",
+     "name": "Salicylic Acid 2%",
+     "benefit": "Penetrates pores to dissolve blockages",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3p0036rwrel7z5jarq",
+     "productId": "cmxklvg3p0032rwrezkjsjf09",
+     "name": "Zinc Sulfate",
+     "benefit": "Reduces inflammation and controls oil",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3p0032rwrezkjsjf09",
+     "concern": "ACNE"
+    },
+    {
+     "productId": "cmxklvg3p0032rwrezkjsjf09",
+     "concern": "LARGE_PORES"
+    },
+    {
+     "productId": "cmxklvg3p0032rwrezkjsjf09",
+     "concern": "OILINESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3p0032rwrezkjsjf09",
+     "skinType": "OILY"
+    },
+    {
+     "productId": "cmxklvg3p0032rwrezkjsjf09",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2q0001rwreusgko7ko",
+    "name": "Serums",
+    "slug": "serums",
+    "description": "Targeted, high-potency formulas that deliver active ingredients deep into your skin.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+    "sortOrder": 2
+   }
+  },
+  {
+   "id": "cmxklvg3q0038rwrevtoauf8r",
+   "name": "Centella Cica Serum",
+   "slug": "centella-cica-serum",
+   "tagline": "Calm in a bottle",
+   "description": "Centella asiatica (cica) is Korean skincare's best-kept secret for healing and soothing. This 90% centella serum is formulated for compromised, reactive, and post-procedure skin. It accelerates wound healing, reduces redness, and reinforces the skin barrier. A must-have for anyone experiencing rosacea, eczema flares, or barrier damage.",
+   "howToUse": "Apply generously after cleansing. Can be layered under any moisturiser. Safe for multiple daily applications. Keep refrigerated for extra soothing effect.",
+   "price": "749",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 9,
+   "antiAgingScore": 0,
+   "brighteningScore": 0,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 10,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2q0001rwreusgko7ko",
+   "images": [
+    {
+     "id": "cmxklvg3q0039rwre93mra4pz",
+     "productId": "cmxklvg3q0038rwrevtoauf8r",
+     "url": "https://picsum.photos/seed/centella/600/600",
+     "altText": "Centella Cica Serum",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3q003arwreexksljpo",
+     "productId": "cmxklvg3q0038rwrevtoauf8r",
+     "name": "Centella Asiatica (90%)",
+     "benefit": "Heals, calms, and regenerates skin cells",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3q003brwre1qwm2ws4",
+     "productId": "cmxklvg3q0038rwrevtoauf8r",
+     "name": "Madecassoside",
+     "benefit": "Anti-inflammatory, speeds healing",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3q003crwre1dh4m93t",
+     "productId": "cmxklvg3q0038rwrevtoauf8r",
+     "name": "Beta-Glucan",
+     "benefit": "Soothes and strengthens skin barrier",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3q0038rwrevtoauf8r",
+     "concern": "SENSITIVITY"
+    },
+    {
+     "productId": "cmxklvg3q0038rwrevtoauf8r",
+     "concern": "DRYNESS"
+    },
+    {
+     "productId": "cmxklvg3q0038rwrevtoauf8r",
+     "concern": "ACNE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3q0038rwrevtoauf8r",
+     "skinType": "SENSITIVE"
+    },
+    {
+     "productId": "cmxklvg3q0038rwrevtoauf8r",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3q0038rwrevtoauf8r",
+     "skinType": "NORMAL"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2q0001rwreusgko7ko",
+    "name": "Serums",
+    "slug": "serums",
+    "description": "Targeted, high-potency formulas that deliver active ingredients deep into your skin.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+    "sortOrder": 2
+   }
+  },
+  {
+   "id": "cmxklvg3r003erwreuiu0c9qm",
+   "name": "Vitamin C Brightening Serum",
+   "slug": "vitamin-c-brightening-serum",
+   "tagline": "20% vitamin C for glass skin",
+   "description": "The most potent vitamin C serum in our lineup. 20% L-ascorbic acid in a ferulic acid and vitamin E base for maximum stability and efficacy. Fights UV-induced pigmentation, boosts collagen production, and delivers intense brightening. Best for skin that's already experienced with vitamin C.",
+   "howToUse": "Apply 3–4 drops to clean skin every morning. Let absorb for 2 minutes before SPF. Store in a cool, dark place. Use within 3 months of opening.",
+   "price": "1099",
+   "compareAtPrice": "1299",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 0,
+   "antiAgingScore": 8,
+   "brighteningScore": 10,
+   "acneScore": 0,
+   "darkSpotScore": 9,
+   "sensitivityScore": 5,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": true,
+   "categoryId": "cmxklvg2q0001rwreusgko7ko",
+   "images": [
+    {
+     "id": "cmxklvg3r003frwrejha81phm",
+     "productId": "cmxklvg3r003erwreuiu0c9qm",
+     "url": "https://picsum.photos/seed/vitaminc/600/600",
+     "altText": "Vitamin C Brightening Serum",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3r003grwrehvqg4ppr",
+     "productId": "cmxklvg3r003erwreuiu0c9qm",
+     "name": "L-Ascorbic Acid 20%",
+     "benefit": "Maximum-strength brightening and anti-aging",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3r003hrwre3afwdsxy",
+     "productId": "cmxklvg3r003erwreuiu0c9qm",
+     "name": "Ferulic Acid",
+     "benefit": "Stabilises vitamin C and doubles its efficacy",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3r003irwrexh47jg59",
+     "productId": "cmxklvg3r003erwreuiu0c9qm",
+     "name": "Vitamin E (Tocopherol)",
+     "benefit": "Antioxidant that enhances vitamin C absorption",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3r003erwreuiu0c9qm",
+     "concern": "DULLNESS"
+    },
+    {
+     "productId": "cmxklvg3r003erwreuiu0c9qm",
+     "concern": "DARK_SPOTS"
+    },
+    {
+     "productId": "cmxklvg3r003erwreuiu0c9qm",
+     "concern": "FINE_LINES"
+    },
+    {
+     "productId": "cmxklvg3r003erwreuiu0c9qm",
+     "concern": "HYPERPIGMENTATION"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3r003erwreuiu0c9qm",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg3r003erwreuiu0c9qm",
+     "skinType": "OILY"
+    },
+    {
+     "productId": "cmxklvg3r003erwreuiu0c9qm",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2q0001rwreusgko7ko",
+    "name": "Serums",
+    "slug": "serums",
+    "description": "Targeted, high-potency formulas that deliver active ingredients deep into your skin.",
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+    "sortOrder": 2
+   }
+  },
+  {
+   "id": "cmxklvg3t003krwreq4cn9mnn",
+   "name": "Shea Butter Rich Cream",
+   "slug": "shea-butter-rich-cream",
+   "tagline": "Luxury nourishment for parched skin",
+   "description": "An intensely nourishing cream for severely dry and dehydrated skin. Unrefined shea butter, mango butter, and avocado oil form an occlusive layer that locks in moisture for 24 hours. Skin feels soft, plump, and supple from the very first application. Ideal as a night cream or winter essential.",
+   "howToUse": "Apply to clean face and neck. Use as a night cream or whenever skin feels extremely dry. A little goes a long way — warm between fingertips first.",
+   "price": "799",
+   "compareAtPrice": "949",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": true,
+   "hydratingScore": 10,
+   "antiAgingScore": 7,
+   "brighteningScore": 0,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 8,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2r0002rwreykthggx8",
+   "images": [
+    {
+     "id": "cmxklvg3t003lrwrec23aelzb",
+     "productId": "cmxklvg3t003krwreq4cn9mnn",
+     "url": "https://picsum.photos/seed/sheabutter/600/600",
+     "altText": "Shea Butter Rich Cream",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3t003mrwrefhbny8x8",
+     "productId": "cmxklvg3t003krwreq4cn9mnn",
+     "name": "Unrefined Shea Butter",
+     "benefit": "Rich in fatty acids, intensely nourishes",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3t003nrwrehsoge4o7",
+     "productId": "cmxklvg3t003krwreq4cn9mnn",
+     "name": "Mango Seed Butter",
+     "benefit": "Deeply moisturising, improves skin elasticity",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3t003orwrenuis3af9",
+     "productId": "cmxklvg3t003krwreq4cn9mnn",
+     "name": "Avocado Oil",
+     "benefit": "Penetrating oil that boosts hydration",
+     "isKeyIngredient": false
+    },
+    {
+     "id": "cmxklvg3t003prwreuloe00j2",
+     "productId": "cmxklvg3t003krwreq4cn9mnn",
+     "name": "Vitamin E",
+     "benefit": "Antioxidant protection against aging",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3t003krwreq4cn9mnn",
+     "concern": "DRYNESS"
+    },
+    {
+     "productId": "cmxklvg3t003krwreq4cn9mnn",
+     "concern": "FINE_LINES"
+    },
+    {
+     "productId": "cmxklvg3t003krwreq4cn9mnn",
+     "concern": "SENSITIVITY"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3t003krwreq4cn9mnn",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3t003krwreq4cn9mnn",
+     "skinType": "SENSITIVE"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2r0002rwreykthggx8",
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Rich, nourishing formulas that lock in hydration and protect your skin all day.",
+    "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600",
+    "sortOrder": 3
+   }
+  },
+  {
+   "id": "cmxklvg3u003rrwre995baw79",
+   "name": "Ceramide Barrier Lotion",
+   "slug": "ceramide-barrier-lotion",
+   "tagline": "Rebuild. Restore. Protect.",
+   "description": "A lightweight but deeply moisturising lotion centred around ceramides — the lipids that form 50% of the skin's natural barrier. When the barrier is compromised (by over-exfoliation, harsh weather, or skin conditions), this ceramide lotion helps rebuild it. Contains three types of ceramides plus cholesterol and fatty acids for complete barrier restoration.",
+   "howToUse": "Apply liberally to face and neck after serums. Suitable for morning and evening. Apply within 60 seconds of cleansing while skin is still slightly damp for best absorption.",
+   "price": "949",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": true,
+   "hydratingScore": 9,
+   "antiAgingScore": 0,
+   "brighteningScore": 0,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 10,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2r0002rwreykthggx8",
+   "images": [
+    {
+     "id": "cmxklvg3u003srwrejw3wry5d",
+     "productId": "cmxklvg3u003rrwre995baw79",
+     "url": "https://picsum.photos/seed/ceramide/600/600",
+     "altText": "Ceramide Barrier Lotion",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3u003trwreht2zxgrm",
+     "productId": "cmxklvg3u003rrwre995baw79",
+     "name": "Ceramide NP, AP, EOP",
+     "benefit": "Rebuilds the skin barrier lipid matrix",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3u003urwrecyhxa0jn",
+     "productId": "cmxklvg3u003rrwre995baw79",
+     "name": "Cholesterol",
+     "benefit": "Essential for barrier function",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3u003vrwresg66xt95",
+     "productId": "cmxklvg3u003rrwre995baw79",
+     "name": "Hyaluronic Acid",
+     "benefit": "Draws water into skin layers",
+     "isKeyIngredient": false
+    },
+    {
+     "id": "cmxklvg3u003wrwrexppsdzah",
+     "productId": "cmxklvg3u003rrwre995baw79",
+     "name": "Phytosphingosine",
+     "benefit": "Antimicrobial, reduces inflammation",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3u003rrwre995baw79",
+     "concern": "DRYNESS"
+    },
+    {
+     "productId": "cmxklvg3u003rrwre995baw79",
+     "concern": "SENSITIVITY"
+    },
+    {
+     "productId": "cmxklvg3u003rrwre995baw79",
+     "concern": "UNEVEN_TEXTURE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3u003rrwre995baw79",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3u003rrwre995baw79",
+     "skinType": "SENSITIVE"
+    },
+    {
+     "productId": "cmxklvg3u003rrwre995baw79",
+     "skinType": "NORMAL"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2r0002rwreykthggx8",
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Rich, nourishing formulas that lock in hydration and protect your skin all day.",
+    "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600",
+    "sortOrder": 3
+   }
+  },
+  {
+   "id": "cmxklvg3w003yrwreagsdlis2",
+   "name": "Jojoba Balancing Gel",
+   "slug": "jojoba-balancing-gel",
+   "tagline": "Hydration that works with your skin, not against it",
+   "description": "A water-based gel moisturiser that finally makes oily skin say yes to hydration. Jojoba oil is molecularly identical to skin's natural sebum, so it tricks the skin into producing less oil. Combined with niacinamide and willow herb, this gel hydrates, mattifies, and controls oil throughout the day.",
+   "howToUse": "Apply a thin layer to clean skin. Absorbs in seconds. Ideal as a morning moisturiser under SPF. Can also be used for touch-up hydration throughout the day.",
+   "price": "699",
+   "compareAtPrice": "799",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 7,
+   "antiAgingScore": 0,
+   "brighteningScore": 5,
+   "acneScore": 6,
+   "darkSpotScore": 0,
+   "sensitivityScore": 7,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2r0002rwreykthggx8",
+   "images": [
+    {
+     "id": "cmxklvg3w003zrwrekdtrw1vl",
+     "productId": "cmxklvg3w003yrwreagsdlis2",
+     "url": "https://picsum.photos/seed/jojoba/600/600",
+     "altText": "Jojoba Balancing Gel",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3w0040rwre5un1hwd3",
+     "productId": "cmxklvg3w003yrwreagsdlis2",
+     "name": "Jojoba Oil",
+     "benefit": "Mimics sebum to regulate natural oil production",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3w0041rwre53y6rhbr",
+     "productId": "cmxklvg3w003yrwreagsdlis2",
+     "name": "Niacinamide 5%",
+     "benefit": "Controls oil and tightens pores",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3w0042rwrean2tbbc1",
+     "productId": "cmxklvg3w003yrwreagsdlis2",
+     "name": "Willow Herb",
+     "benefit": "Anti-inflammatory, reduces redness",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3w003yrwreagsdlis2",
+     "concern": "OILINESS"
+    },
+    {
+     "productId": "cmxklvg3w003yrwreagsdlis2",
+     "concern": "LARGE_PORES"
+    },
+    {
+     "productId": "cmxklvg3w003yrwreagsdlis2",
+     "concern": "ACNE"
+    },
+    {
+     "productId": "cmxklvg3w003yrwreagsdlis2",
+     "concern": "DULLNESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3w003yrwreagsdlis2",
+     "skinType": "OILY"
+    },
+    {
+     "productId": "cmxklvg3w003yrwreagsdlis2",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg3w003yrwreagsdlis2",
+     "skinType": "NORMAL"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2r0002rwreykthggx8",
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Rich, nourishing formulas that lock in hydration and protect your skin all day.",
+    "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600",
+    "sortOrder": 3
+   }
+  },
+  {
+   "id": "cmxklvg3x0044rwreyng77v5l",
+   "name": "SPF 30 Daytime Protect",
+   "slug": "spf30-daytime-protect",
+   "tagline": "The last step your skin truly needs",
+   "description": "An elegant, non-greasy daily moisturiser with broad-spectrum SPF 30 UVA/UVB protection. Unlike heavy sunscreens, this formula absorbs beautifully under makeup with a subtle luminous finish. Doubles as your morning moisturiser. No white cast, no pilling, no compromise.",
+   "howToUse": "Apply as the last step of your morning skincare routine. Use at least half a teaspoon for your face. Reapply every 2 hours if outdoors. Do not use as a PM moisturiser.",
+   "price": "849",
+   "compareAtPrice": "999",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": true,
+   "hydratingScore": 7,
+   "antiAgingScore": 0,
+   "brighteningScore": 5,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 7,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2r0002rwreykthggx8",
+   "images": [
+    {
+     "id": "cmxklvg3x0045rwreaj546mzu",
+     "productId": "cmxklvg3x0044rwreyng77v5l",
+     "url": "https://picsum.photos/seed/spf30/600/600",
+     "altText": "SPF 30 Daytime Protect",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3x0046rwrexmhjwl35",
+     "productId": "cmxklvg3x0044rwreyng77v5l",
+     "name": "Zinc Oxide + Titanium Dioxide",
+     "benefit": "Broad-spectrum UVA/UVB mineral protection",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3x0047rwrerxhsdw68",
+     "productId": "cmxklvg3x0044rwreyng77v5l",
+     "name": "Hyaluronic Acid",
+     "benefit": "Maintains hydration under sun protection",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3x0048rwre5rivl6xu",
+     "productId": "cmxklvg3x0044rwreyng77v5l",
+     "name": "Vitamin E",
+     "benefit": "Antioxidant boost against UV damage",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3x0044rwreyng77v5l",
+     "concern": "DARK_SPOTS"
+    },
+    {
+     "productId": "cmxklvg3x0044rwreyng77v5l",
+     "concern": "FINE_LINES"
+    },
+    {
+     "productId": "cmxklvg3x0044rwreyng77v5l",
+     "concern": "DULLNESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3x0044rwreyng77v5l",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg3x0044rwreyng77v5l",
+     "skinType": "OILY"
+    },
+    {
+     "productId": "cmxklvg3x0044rwreyng77v5l",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg3x0044rwreyng77v5l",
+     "skinType": "DRY"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2r0002rwreykthggx8",
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Rich, nourishing formulas that lock in hydration and protect your skin all day.",
+    "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600",
+    "sortOrder": 3
+   }
+  },
+  {
+   "id": "cmxklvg3y004arwred4yq6b17",
+   "name": "Overnight Renewal Butter",
+   "slug": "overnight-renewal-butter",
+   "tagline": "Wake up to transformed skin",
+   "description": "A rich overnight treatment that works with your skin's natural nocturnal repair cycle. Formulated with retinaldehyde (the gentler retinoid), bakuchiol, and a complex of plant stem cells, this butter accelerates cell turnover while you sleep. Morning skin is noticeably brighter, smoother, and firmer.",
+   "howToUse": "PM only. After all serums, apply a generous layer to face and neck. Leave on overnight. Wake up and rinse with water if desired, or leave on. Use 3–5 nights per week.",
+   "price": "1249",
+   "compareAtPrice": "1499",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 9,
+   "antiAgingScore": 10,
+   "brighteningScore": 8,
+   "acneScore": 0,
+   "darkSpotScore": 7,
+   "sensitivityScore": 6,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2r0002rwreykthggx8",
+   "images": [
+    {
+     "id": "cmxklvg3y004brwreawr0i6bb",
+     "productId": "cmxklvg3y004arwred4yq6b17",
+     "url": "https://picsum.photos/seed/overnight/600/600",
+     "altText": "Overnight Renewal Butter",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg3y004crwrebwgvdqet",
+     "productId": "cmxklvg3y004arwred4yq6b17",
+     "name": "Retinaldehyde",
+     "benefit": "Gentle retinoid for overnight cell renewal",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3y004drwrex5u2lqpo",
+     "productId": "cmxklvg3y004arwred4yq6b17",
+     "name": "Bakuchiol",
+     "benefit": "Boosts retinaldehyde without added irritation",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg3y004erwreob8yqleu",
+     "productId": "cmxklvg3y004arwred4yq6b17",
+     "name": "Plant Stem Cell Complex",
+     "benefit": "Activates skin's own repair mechanisms",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg3y004arwred4yq6b17",
+     "concern": "FINE_LINES"
+    },
+    {
+     "productId": "cmxklvg3y004arwred4yq6b17",
+     "concern": "DULLNESS"
+    },
+    {
+     "productId": "cmxklvg3y004arwred4yq6b17",
+     "concern": "DARK_SPOTS"
+    },
+    {
+     "productId": "cmxklvg3y004arwred4yq6b17",
+     "concern": "UNEVEN_TEXTURE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg3y004arwred4yq6b17",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg3y004arwred4yq6b17",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg3y004arwred4yq6b17",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2r0002rwreykthggx8",
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Rich, nourishing formulas that lock in hydration and protect your skin all day.",
+    "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600",
+    "sortOrder": 3
+   }
+  },
+  {
+   "id": "cmxklvg40004grwreqshidwza",
+   "name": "Aloe Vera Hydra Gel",
+   "slug": "aloe-vera-hydra-gel",
+   "tagline": "Pure, simple, endlessly versatile",
+   "description": "99% pure organic aloe vera gel — the most versatile skincare product you can own. Use it as a lightweight moisturiser, soothing after-sun treatment, calming mask, or makeup primer. Cold-processed and free from synthetic additives, it's the most natural way to hydrate and heal your skin.",
+   "howToUse": "Can be used multiple ways: (1) Daily moisturiser — apply a generous layer and let absorb. (2) Soothing mask — apply thick layer, leave 20 min, rinse. (3) Sunburn relief — apply cold from fridge. (4) Under makeup as a primer.",
+   "price": "299",
+   "compareAtPrice": "349",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 8,
+   "antiAgingScore": 0,
+   "brighteningScore": 0,
+   "acneScore": 5,
+   "darkSpotScore": 0,
+   "sensitivityScore": 10,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2r0002rwreykthggx8",
+   "images": [
+    {
+     "id": "cmxklvg40004hrwre01u36n6e",
+     "productId": "cmxklvg40004grwreqshidwza",
+     "url": "https://picsum.photos/seed/aloevera/600/600",
+     "altText": "Aloe Vera Hydra Gel",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg40004irwrevetp7bqe",
+     "productId": "cmxklvg40004grwreqshidwza",
+     "name": "Organic Aloe Vera (99%)",
+     "benefit": "Hydrates, heals, and soothes any skin type",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg40004jrwrewiapx8yd",
+     "productId": "cmxklvg40004grwreqshidwza",
+     "name": "Xanthan Gum",
+     "benefit": "Natural thickener, no synthetic gels",
+     "isKeyIngredient": false
+    },
+    {
+     "id": "cmxklvg40004krwre1n96e7gc",
+     "productId": "cmxklvg40004grwreqshidwza",
+     "name": "Vitamin C",
+     "benefit": "Preserves and adds a brightening touch",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg40004grwreqshidwza",
+     "concern": "SENSITIVITY"
+    },
+    {
+     "productId": "cmxklvg40004grwreqshidwza",
+     "concern": "DRYNESS"
+    },
+    {
+     "productId": "cmxklvg40004grwreqshidwza",
+     "concern": "ACNE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg40004grwreqshidwza",
+     "skinType": "SENSITIVE"
+    },
+    {
+     "productId": "cmxklvg40004grwreqshidwza",
+     "skinType": "OILY"
+    },
+    {
+     "productId": "cmxklvg40004grwreqshidwza",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg40004grwreqshidwza",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg40004grwreqshidwza",
+     "skinType": "NORMAL"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2r0002rwreykthggx8",
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Rich, nourishing formulas that lock in hydration and protect your skin all day.",
+    "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600",
+    "sortOrder": 3
+   }
+  },
+  {
+   "id": "cmxklvg41004mrwrey7q6twk4",
+   "name": "Oat Milk Calming Cream",
+   "slug": "oat-milk-calming-cream",
+   "tagline": "Science-backed comfort for irritated skin",
+   "description": "Colloidal oatmeal has been clinically proven to relieve itching, redness, and irritation in compromised and eczema-prone skin. This rich but non-greasy cream delivers colloidal oatmeal alongside allantoin and bisabolol for triple soothing action. Safe for babies, pregnancy, and the most reactive skin.",
+   "howToUse": "Apply to clean skin as often as needed. Can be used on face and body. Safe for daily use. For eczema flares, apply immediately after bathing to lock in moisture.",
+   "price": "749",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 9,
+   "antiAgingScore": 0,
+   "brighteningScore": 0,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 10,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2r0002rwreykthggx8",
+   "images": [
+    {
+     "id": "cmxklvg41004nrwrezrgjxuzh",
+     "productId": "cmxklvg41004mrwrey7q6twk4",
+     "url": "https://picsum.photos/seed/oatmilk/600/600",
+     "altText": "Oat Milk Calming Cream",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg41004orwre919hqfw3",
+     "productId": "cmxklvg41004mrwrey7q6twk4",
+     "name": "Colloidal Oatmeal",
+     "benefit": "FDA-approved skin protectant, relieves eczema",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg41004prwrearehhobt",
+     "productId": "cmxklvg41004mrwrey7q6twk4",
+     "name": "Allantoin",
+     "benefit": "Repairs and calms irritated skin",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg41004qrwrelox4618i",
+     "productId": "cmxklvg41004mrwrey7q6twk4",
+     "name": "Bisabolol",
+     "benefit": "Anti-inflammatory derived from chamomile",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg41004mrwrey7q6twk4",
+     "concern": "SENSITIVITY"
+    },
+    {
+     "productId": "cmxklvg41004mrwrey7q6twk4",
+     "concern": "DRYNESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg41004mrwrey7q6twk4",
+     "skinType": "SENSITIVE"
+    },
+    {
+     "productId": "cmxklvg41004mrwrey7q6twk4",
+     "skinType": "DRY"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2r0002rwreykthggx8",
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Rich, nourishing formulas that lock in hydration and protect your skin all day.",
+    "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600",
+    "sortOrder": 3
+   }
+  },
+  {
+   "id": "cmxklvg42004srwre0chcnkfb",
+   "name": "Squalane Glow Drops",
+   "slug": "squalane-glow-drops",
+   "tagline": "A drop of luxury, a lifetime of glow",
+   "description": "Pure 100% plant-derived squalane — the skin's own lipid, now in a bottle. These silky glow drops can be used alone, mixed into your moisturiser, or layered over serums to add a natural luminosity and lock in all active ingredients underneath. Suitable for every skin type, including oily.",
+   "howToUse": "Use 2–3 drops as a final layer over your routine for a dewy finish. Or mix 1–2 drops into your moisturiser to boost its nourishing power. Can also be applied to dry areas only.",
+   "price": "899",
+   "compareAtPrice": "1099",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 9,
+   "antiAgingScore": 6,
+   "brighteningScore": 0,
+   "acneScore": 0,
+   "darkSpotScore": 0,
+   "sensitivityScore": 10,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2r0002rwreykthggx8",
+   "images": [
+    {
+     "id": "cmxklvg42004trwre64shnmeg",
+     "productId": "cmxklvg42004srwre0chcnkfb",
+     "url": "https://picsum.photos/seed/squalane/600/600",
+     "altText": "Squalane Glow Drops",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg42004urwre7fywuc6y",
+     "productId": "cmxklvg42004srwre0chcnkfb",
+     "name": "Plant-Derived Squalane 100%",
+     "benefit": "Mimics skin lipids, zero pore-clogging",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg42004vrwre0453d59i",
+     "productId": "cmxklvg42004srwre0chcnkfb",
+     "name": "Rosehip Oil",
+     "benefit": "Added glow and vitamin C boost",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg42004srwre0chcnkfb",
+     "concern": "DRYNESS"
+    },
+    {
+     "productId": "cmxklvg42004srwre0chcnkfb",
+     "concern": "FINE_LINES"
+    },
+    {
+     "productId": "cmxklvg42004srwre0chcnkfb",
+     "concern": "DULLNESS"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg42004srwre0chcnkfb",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg42004srwre0chcnkfb",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg42004srwre0chcnkfb",
+     "skinType": "SENSITIVE"
+    },
+    {
+     "productId": "cmxklvg42004srwre0chcnkfb",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg42004srwre0chcnkfb",
+     "skinType": "OILY"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2r0002rwreykthggx8",
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Rich, nourishing formulas that lock in hydration and protect your skin all day.",
+    "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600",
+    "sortOrder": 3
+   }
+  },
+  {
+   "id": "cmxklvg44004xrwre7k3ym007",
+   "name": "Probiotic Balance Moisturizer",
+   "slug": "probiotic-balance-moisturizer",
+   "tagline": "Feed your skin's microbiome",
+   "description": "The future of skincare is microbiome-friendly. This moisturiser contains a live probiotic blend that strengthens the skin's resident bacteria, reducing inflammation, improving barrier function, and preventing acne at its source. Paired with prebiotic inulin to feed the good bacteria. Light texture, big results.",
+   "howToUse": "Apply morning and evening after serums. Can be used as a standalone moisturiser or under night cream. Store below 25°C. Do not freeze.",
+   "price": "1099",
+   "compareAtPrice": null,
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 8,
+   "antiAgingScore": 0,
+   "brighteningScore": 0,
+   "acneScore": 7,
+   "darkSpotScore": 0,
+   "sensitivityScore": 9,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2r0002rwreykthggx8",
+   "images": [
+    {
+     "id": "cmxklvg44004yrwrekmy2vedh",
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "url": "https://picsum.photos/seed/probiotic/600/600",
+     "altText": "Probiotic Balance Moisturizer",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg44004zrwrezvx3o85a",
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "name": "Live Probiotic Blend (Lactobacillus)",
+     "benefit": "Balances skin microbiome, reduces inflammation",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg440050rwrezsr44l4l",
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "name": "Prebiotic Inulin",
+     "benefit": "Feeds good bacteria for long-term skin health",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg440051rwreixaddcjf",
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "name": "Ceramide",
+     "benefit": "Supports barrier alongside microbiome benefits",
+     "isKeyIngredient": false
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "concern": "ACNE"
+    },
+    {
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "concern": "SENSITIVITY"
+    },
+    {
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "concern": "DULLNESS"
+    },
+    {
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "concern": "LARGE_PORES"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "skinType": "OILY"
+    },
+    {
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "skinType": "COMBINATION"
+    },
+    {
+     "productId": "cmxklvg44004xrwre7k3ym007",
+     "skinType": "SENSITIVE"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2r0002rwreykthggx8",
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Rich, nourishing formulas that lock in hydration and protect your skin all day.",
+    "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600",
+    "sortOrder": 3
+   }
+  },
+  {
+   "id": "cmxklvg450053rwrefmb72ygz",
+   "name": "Rose Hip Nourishing Oil",
+   "slug": "rose-hip-nourishing-oil",
+   "tagline": "Chile's beauty secret, now yours",
+   "description": "100% pure cold-pressed rosehip seed oil from Chilean roses. One of the richest natural sources of omega-3 and omega-6 fatty acids, trans-retinoic acid (natural vitamin A), and vitamin C. Used by models worldwide for its ability to fade scars, stretch marks, and fine lines over time. A cult-classic, for good reason.",
+   "howToUse": "Apply 2–4 drops to clean skin at night. Press gently. Can be used alone or layered under a night cream. Start with every other night if your skin is new to facial oils.",
+   "price": "749",
+   "compareAtPrice": "899",
+   "stock": 100,
+   "isActive": true,
+   "isFeatured": false,
+   "hydratingScore": 8,
+   "antiAgingScore": 8,
+   "brighteningScore": 7,
+   "acneScore": 0,
+   "darkSpotScore": 7,
+   "sensitivityScore": 6,
+   "hasFragrance": false,
+   "hasRetinol": false,
+   "hasNutOils": false,
+   "hasAcids": false,
+   "categoryId": "cmxklvg2r0002rwreykthggx8",
+   "images": [
+    {
+     "id": "cmxklvg450054rwregfu48c2c",
+     "productId": "cmxklvg450053rwrefmb72ygz",
+     "url": "https://picsum.photos/seed/rosehipoil/600/600",
+     "altText": "Rose Hip Nourishing Oil",
+     "sortOrder": 0,
+     "isPrimary": true
+    }
+   ],
+   "ingredients": [
+    {
+     "id": "cmxklvg450055rwre2e7cb7zb",
+     "productId": "cmxklvg450053rwrefmb72ygz",
+     "name": "Cold-Pressed Rosehip Seed Oil",
+     "benefit": "Omega 3, 6, natural vitamin A and C",
+     "isKeyIngredient": true
+    },
+    {
+     "id": "cmxklvg450056rwre9ol6gawe",
+     "productId": "cmxklvg450053rwrefmb72ygz",
+     "name": "Trans-Retinoic Acid (natural)",
+     "benefit": "Naturally occurring retinoid for cell renewal",
+     "isKeyIngredient": true
+    }
+   ],
+   "skinConcerns": [
+    {
+     "productId": "cmxklvg450053rwrefmb72ygz",
+     "concern": "FINE_LINES"
+    },
+    {
+     "productId": "cmxklvg450053rwrefmb72ygz",
+     "concern": "DARK_SPOTS"
+    },
+    {
+     "productId": "cmxklvg450053rwrefmb72ygz",
+     "concern": "DULLNESS"
+    },
+    {
+     "productId": "cmxklvg450053rwrefmb72ygz",
+     "concern": "UNEVEN_TEXTURE"
+    }
+   ],
+   "skinTypes": [
+    {
+     "productId": "cmxklvg450053rwrefmb72ygz",
+     "skinType": "DRY"
+    },
+    {
+     "productId": "cmxklvg450053rwrefmb72ygz",
+     "skinType": "NORMAL"
+    },
+    {
+     "productId": "cmxklvg450053rwrefmb72ygz",
+     "skinType": "COMBINATION"
+    }
+   ],
+   "category": {
+    "id": "cmxklvg2r0002rwreykthggx8",
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Rich, nourishing formulas that lock in hydration and protect your skin all day.",
+    "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600",
+    "sortOrder": 3
+   }
+  }
+ ]
+}

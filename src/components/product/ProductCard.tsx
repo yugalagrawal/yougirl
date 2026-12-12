@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ProductArt } from "@/components/product/ProductArt";
 import Link from "next/link";
 import { formatPrice } from "@/lib/utils";
 import { Badge } from "@/components/ui/Badge";
@@ -32,17 +32,7 @@ export function ProductCard({ product, quizScore, quizReasons }: ProductCardProp
     <div className="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col">
       {/* Image */}
       <Link href={`/products/${product.slug}`} className="block relative aspect-square bg-sand overflow-hidden">
-        {primaryImage ? (
-          <Image
-            src={primaryImage.url}
-            alt={primaryImage.altText ?? product.name}
-            fill
-            className="object-cover group-hover:scale-105 transition-transform duration-500"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          />
-        ) : (
-          <div className="w-full h-full bg-gradient-to-br from-blush to-sand" />
-        )}
+        <ProductArt name={product.name} category={product.category.slug} className="w-full h-full group-hover:scale-105 transition-transform duration-500" />
         {product.isFeatured && (
           <div className="absolute top-3 left-3">
             <Badge variant="plum">Bestseller</Badge>

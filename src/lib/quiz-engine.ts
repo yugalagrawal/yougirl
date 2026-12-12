@@ -1,4 +1,4 @@
-import { SkinType, SkinConcern, BudgetRange, AgeRange } from "@prisma/client";
+import { SkinType, SkinConcern, BudgetRange, AgeRange } from "@/lib/enums";
 
 export interface QuizAnswers {
   skinType: SkinType;

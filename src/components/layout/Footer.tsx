@@ -4,6 +4,28 @@ import { Heart } from "lucide-react";
 export function Footer() {
   return (
     <footer className="bg-charcoal text-cream mt-24">
+      {/* Sample-site call to action */}
+      <div className="border-b border-cream/10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div className="max-w-2xl">
+            <p className="text-xs font-semibold tracking-[0.22em] uppercase text-blush mb-2">You&apos;re browsing a sample</p>
+            <h3 className="font-display text-2xl sm:text-3xl text-white mb-2">Want a store like this for your brand?</h3>
+            <p className="text-cream/65 text-sm leading-relaxed">
+              YouGirl is a demo D2C skincare website built by YProjects: catalog, skin quiz, cart, checkout and
+              OTP login, all fully working. Every product, review and order here is sample data. We design and build
+              the real thing for your brand.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3 shrink-0">
+            <a href="https://yprojects.in/#contact" className="bg-white text-plum px-6 py-3 rounded-full font-semibold text-sm hover:bg-blush transition-colors">
+              Get your own store
+            </a>
+            <a href="https://yprojects.in" className="border border-cream/25 text-white px-6 py-3 rounded-full font-semibold text-sm hover:border-white transition-colors">
+              Explore YProjects
+            </a>
+          </div>
+        </div>
+      </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Brand */}
@@ -59,8 +81,8 @@ export function Footer() {
               <li>Free shipping above ₹499</li>
               <li>No animal testing, ever</li>
               <li className="mt-4">
-                <a href="mailto:hello@yougirl.in" className="hover:text-white transition-colors">
-                  hello@yougirl.in
+                <a href="mailto:yprojects.admin@gmail.com" className="hover:text-white transition-colors">
+                  yprojects.admin@gmail.com
                 </a>
               </li>
             </ul>

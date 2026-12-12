@@ -1,8 +1,7 @@
-import { prisma } from "@/lib/prisma";
+import { queryProducts, categories } from "@/lib/catalog";
 import { ProductCard } from "@/components/product/ProductCard";
 import { ProductFilters } from "@/components/products/ProductFilters";
 import { ProductSummary } from "@/types/product";
-import { SkinType, SkinConcern } from "@prisma/client";
 import type { Metadata } from "next";
 
 export const dynamic = "force-dynamic";
@@ -25,48 +24,7 @@ export default async function ProductsPage({
   }>;
 }) {
   const params = await searchParams;
-
-  // Build Prisma where clause from URL params
-  const where: Record<string, unknown> = { isActive: true };
-
-  if (params.category) {
-    where.category = { slug: params.category };
-  }
-  if (params.skinType && Object.values(SkinType).includes(params.skinType as SkinType)) {
-    where.skinTypes = { some: { skinType: params.skinType as SkinType } };
-  }
-  if (params.concern && Object.values(SkinConcern).includes(params.concern as SkinConcern)) {
-    where.skinConcerns = { some: { concern: params.concern as SkinConcern } };
-  }
-  if (params.q) {
-    where.OR = [
-      { name: { contains: params.q, mode: "insensitive" } },
-      { description: { contains: params.q, mode: "insensitive" } },
-      { tagline: { contains: params.q, mode: "insensitive" } },
-    ];
-  }
-
-  const orderBy =
-    params.sort === "price_asc"
-      ? { price: "asc" as const }
-      : params.sort === "price_desc"
-        ? { price: "desc" as const }
-        : [{ isFeatured: "desc" as const }, { createdAt: "desc" as const }];
-
-  const [products, categories] = await Promise.all([
-    prisma.product.findMany({
-      where,
-      orderBy,
-      include: {
-        category: { select: { name: true, slug: true } },
-        images: { where: { isPrimary: true }, take: 1 },
-        skinConcerns: { select: { concern: true } },
-        skinTypes: { select: { skinType: true } },
-      },
-    }),
-    prisma.category.findMany({ orderBy: { sortOrder: "asc" } }),
-  ]);
-
+  const products = queryProducts(params);
   const categoryName = categories.find((c) => c.slug === params.category)?.name;
 
   const pageTitle = params.q

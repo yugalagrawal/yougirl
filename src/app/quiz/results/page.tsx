@@ -1,9 +1,10 @@
 "use client";
 
+import { ProductArt } from "@/components/product/ProductArt";
+
 import { useQuizStore } from "@/stores/quizStore";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { formatPrice } from "@/lib/utils";
 import { Badge } from "@/components/ui/Badge";
@@ -69,17 +70,7 @@ export default function QuizResultsPage() {
       {/* Top pick highlight */}
       <div className="bg-gradient-to-br from-blush to-sand rounded-3xl p-8 mb-10 flex flex-col sm:flex-row gap-8 items-center">
         <div className="relative w-40 h-40 rounded-2xl overflow-hidden flex-shrink-0 bg-white">
-          {topPick.product.images?.[0]?.url ? (
-            <Image
-              src={topPick.product.images[0].url}
-              alt={topPick.product.name}
-              fill
-              className="object-cover"
-              sizes="160px"
-            />
-          ) : (
-            <div className="w-full h-full bg-blush/40" />
-          )}
+          <ProductArt name={topPick.product.name} category={topPick.product.category.slug} className="w-full h-full" />
         </div>
         <div className="flex-1">
           <div className="flex items-center gap-2 mb-2">
@@ -118,17 +109,7 @@ export default function QuizResultsPage() {
             {recommendations.slice(1).map((rec) => (
               <div key={rec.id} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
                 <div className="relative aspect-square bg-sand">
-                  {rec.product.images?.[0]?.url ? (
-                    <Image
-                      src={rec.product.images[0].url}
-                      alt={rec.product.name}
-                      fill
-                      className="object-cover"
-                      sizes="(max-width: 640px) 100vw, 33vw"
-                    />
-                  ) : (
-                    <div className="w-full h-full bg-blush/30" />
-                  )}
+                  <ProductArt name={rec.product.name} category={rec.product.category.slug} className="w-full h-full" />
                   <div className="absolute top-3 left-3">
                     <Badge variant="sage">Match #{rec.rank}</Badge>
                   </div>

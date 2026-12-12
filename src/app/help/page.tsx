@@ -2,7 +2,7 @@
 
 import { useState, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
-import { useSession } from "next-auth/react";
+import { useAuthStore } from "@/stores/authStore";
 import Link from "next/link";
 
 type IssueType = "DAMAGED_PRODUCT" | "EXPIRED_PRODUCT" | "WRONG_ITEM" | "MISSING_ITEM" | "OTHER";
@@ -17,7 +17,8 @@ const ISSUE_OPTIONS: { value: IssueType; icon: string; label: string }[] = [
 
 function HelpForm() {
   const searchParams = useSearchParams();
-  const { data: session } = useSession();
+  const user = useAuthStore((st) => st.user);
+  const session = user ? { user: { email: user.method === "phone" ? "" : user.identifier } } : null;
 
   const [issueType, setIssueType] = useState<IssueType | "">("");
   const [orderNumber, setOrderNumber] = useState(searchParams.get("order") ?? "");
@@ -48,23 +49,9 @@ function HelpForm() {
 
     setLoading(true);
     try {
-      const res = await fetch("/api/support", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          issueType,
-          orderNumber: orderNumber || undefined,
-          description,
-          email,
-          phone: phone || undefined,
-        }),
-      });
-      const data = await res.json();
-      if (!res.ok) {
-        setError(data.error ?? "Failed to submit request. Please try again.");
-        return;
-      }
-      setTicketNumber(data.ticketNumber);
+      // Sample store: no ticket is actually sent.
+      await new Promise((r) => setTimeout(r, 600));
+      setTicketNumber(`TKT-${Math.floor(1000 + Math.random() * 9000)}`);
     } finally {
       setLoading(false);
     }

@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { SkinType, SkinConcern, BudgetRange, AgeRange } from "@prisma/client";
+import { SkinType, SkinConcern, BudgetRange, AgeRange } from "@/lib/enums";
 
 export const QuizAnswersSchema = z.object({
   skinType: z.nativeEnum(SkinType),

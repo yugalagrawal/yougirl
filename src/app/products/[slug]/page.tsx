@@ -1,6 +1,8 @@
-import { prisma } from "@/lib/prisma";
+import { ProductArt } from "@/components/product/ProductArt";
+import { getProduct, products } from "@/lib/catalog";
+import { ProductCard } from "@/components/product/ProductCard";
+import type { ProductSummary } from "@/types/product";
 import { notFound } from "next/navigation";
-import Image from "next/image";
 import Link from "next/link";
 import { formatPrice } from "@/lib/utils";
 import { Badge } from "@/components/ui/Badge";
@@ -14,7 +16,7 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const product = await prisma.product.findUnique({ where: { slug } });
+  const product = getProduct(slug);
   if (!product) return { title: "Product Not Found" };
   return {
     title: product.name,
@@ -34,25 +36,23 @@ const CONCERN_LABELS: Record<string, string> = {
 export default async function ProductDetailPage({ params }: Props) {
   const { slug } = await params;
 
-  const product = await prisma.product.findFirst({
-    where: { slug, isActive: true },
-    include: {
-      category: true,
-      images: { orderBy: { sortOrder: "asc" } },
-      ingredients: { orderBy: { isKeyIngredient: "desc" } },
-      skinConcerns: true,
-      skinTypes: true,
-    },
-  });
+  const product = getProduct(slug);
 
   if (!product) notFound();
 
   const primaryImage = product.images.find((i) => i.isPrimary) ?? product.images[0];
-  const priceNum = Number(product.price);
+  const priceNum = product.price;
   const comparePriceNum = product.compareAtPrice ? Number(product.compareAtPrice) : null;
   const discount = comparePriceNum
     ? Math.round((1 - priceNum / comparePriceNum) * 100)
     : null;
+
+  // Complete the routine: one bestseller from each of the other steps
+  const pairs = products
+    .filter((p) => p.category.slug !== product.category.slug)
+    .sort((a, b) => Number(b.isFeatured) - Number(a.isFeatured))
+    .filter((p, i, arr) => arr.findIndex((x) => x.category.slug === p.category.slug) === i)
+    .slice(0, 2);
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -61,35 +61,14 @@ export default async function ProductDetailPage({ params }: Props) {
         {/* Images */}
         <div className="space-y-4">
           <div className="relative aspect-square rounded-2xl overflow-hidden bg-sand">
-            {primaryImage ? (
-              <Image
-                src={primaryImage.url}
-                alt={primaryImage.altText ?? product.name}
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                priority
-              />
-            ) : (
-              <div className="w-full h-full bg-gradient-to-br from-blush to-sand" />
-            )}
+            <ProductArt name={product.name} category={product.category.slug} className="w-full h-full" />
             {discount && (
               <div className="absolute top-4 left-4 bg-plum text-white text-sm font-bold px-3 py-1 rounded-full">
                 -{discount}%
               </div>
             )}
           </div>
-          {/* Thumbnail strip */}
-          {product.images.length > 1 && (
-            <div className="flex gap-3">
-              {product.images.map((img) => (
-                <div key={img.id} className="relative w-20 h-20 rounded-xl overflow-hidden bg-sand flex-shrink-0">
-                  <Image src={img.url} alt={img.altText ?? product.name} fill className="object-cover" sizes="80px" />
-                </div>
-              ))}
-            </div>
-          )}
-        </div>
+          </div>
 
         {/* Details */}
         <div>
@@ -173,6 +152,18 @@ export default async function ProductDetailPage({ params }: Props) {
           )}
         </div>
       </div>
+
+      {pairs.length > 0 && (
+        <section className="mt-20">
+          <p className="text-xs font-semibold tracking-[0.22em] uppercase text-plum/70 mb-2">Complete your routine</p>
+          <h2 className="font-display text-2xl sm:text-3xl text-charcoal mb-6">Pairs well with</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {pairs.map((p) => (
+              <ProductCard key={p.id} product={p as unknown as ProductSummary} />
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

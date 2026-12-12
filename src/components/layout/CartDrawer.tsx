@@ -1,16 +1,26 @@
 "use client";
 
+import { getProduct } from "@/lib/catalog";
+import { ProductArt } from "@/components/product/ProductArt";
+
 import { useCartStore } from "@/stores/cartStore";
 import { formatPrice } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
-import Image from "next/image";
 import Link from "next/link";
 import { X, ShoppingBag, Trash2, Plus, Minus } from "lucide-react";
 import { useEffect } from "react";
+import { useHydrated } from "@/stores/authStore";
 
 export function CartDrawer() {
-  const { items, isOpen, closeCart, removeItem, updateQuantity, itemCount, subtotal, shippingCharge, total } =
-    useCartStore();
+  const store = useCartStore();
+  const hydrated = useHydrated();
+  const { isOpen, closeCart, removeItem, updateQuantity } = store;
+  // Render an empty bag until the saved cart has been read, so server and client HTML match.
+  const items = hydrated ? store.items : [];
+  const itemCount = () => items.reduce((n, i) => n + i.quantity, 0);
+  const subtotal = () => (hydrated ? store.subtotal() : 0);
+  const shippingCharge = () => (hydrated ? store.shippingCharge() : 0);
+  const total = () => (hydrated ? store.total() : 0);
 
   // Prevent body scroll when open
   useEffect(() => {
@@ -65,17 +75,7 @@ export function CartDrawer() {
               <div key={item.productId} className="flex gap-4 bg-white rounded-xl p-4">
                 {/* Image */}
                 <div className="relative w-20 h-20 rounded-lg overflow-hidden bg-sand flex-shrink-0">
-                  {item.imageUrl ? (
-                    <Image
-                      src={item.imageUrl}
-                      alt={item.name}
-                      fill
-                      className="object-cover"
-                      sizes="80px"
-                    />
-                  ) : (
-                    <div className="w-full h-full bg-blush" />
-                  )}
+                  <ProductArt name={item.name} category={getProduct(item.slug)?.category.slug ?? "cleansers"} className="w-full h-full" />
                 </div>
 
                 {/* Details */}
@@ -137,11 +137,21 @@ export function CartDrawer() {
                   {shippingCharge() === 0 ? "FREE" : formatPrice(shippingCharge())}
                 </span>
               </div>
-              {shippingCharge() > 0 && (
-                <p className="text-xs text-taupe/70">
-                  Add {formatPrice(499 - subtotal())} more for free shipping
-                </p>
-              )}
+              <div className="pt-1">
+                {shippingCharge() > 0 ? (
+                  <p className="text-xs text-plum font-medium mb-1.5">
+                    Add {formatPrice(499 - subtotal())} more for free shipping
+                  </p>
+                ) : (
+                  <p className="text-xs text-green-700 font-medium mb-1.5">🎉 You&apos;ve unlocked free shipping</p>
+                )}
+                <div className="h-1.5 bg-sand rounded-full overflow-hidden">
+                  <div
+                    className="h-full bg-plum rounded-full transition-all duration-500"
+                    style={{ width: `${Math.min(100, (subtotal() / 499) * 100)}%` }}
+                  />
+                </div>
+              </div>
               <div className="flex justify-between font-semibold text-charcoal pt-1 border-t border-sand">
                 <span>Total</span>
                 <span className="text-plum">{formatPrice(total())}</span>

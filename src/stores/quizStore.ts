@@ -1,7 +1,9 @@
 "use client";
 
 import { create } from "zustand";
-import { QUIZ_QUESTIONS } from "@/lib/quiz-engine";
+import { QUIZ_QUESTIONS, scoreProducts } from "@/lib/quiz-engine";
+import { QuizAnswersSchema } from "@/lib/validators/quiz";
+import { products } from "@/lib/catalog";
 
 export interface QuizAnswers {
   skinType?: string;
@@ -26,6 +28,7 @@ export interface QuizRecommendation {
     tagline: string;
     price: number;
     images: { url: string; altText?: string | null }[];
+    category: { name: string; slug: string };
     skinConcerns: { concern: string }[];
   };
 }
@@ -75,27 +78,29 @@ export const useQuizStore = create<QuizStore>((set, get) => ({
     set({ isSubmitting: true, error: null });
 
     try {
-      const res = await fetch("/api/quiz/submit", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          skinType: answers.skinType,
-          ageRange: answers.ageRange,
-          skinConcerns: answers.skinConcerns ?? [],
-          goals: answers.goals ?? [],
-          allergies: (answers.allergies ?? []).filter((a) => a !== "none"),
-          routineExperience: answers.routineExperience ?? "none",
-          texturePreferences: answers.texturePreferences ?? [],
-          budget: answers.budget ?? "RANGE_500_1000",
-        }),
+      // Sample site: scoring runs entirely in the browser against the static catalog.
+      const parsed = QuizAnswersSchema.parse({
+        skinType: answers.skinType,
+        ageRange: answers.ageRange,
+        skinConcerns: answers.skinConcerns ?? [],
+        goals: answers.goals ?? [],
+        allergies: (answers.allergies ?? []).filter((a) => a !== "none"),
+        routineExperience: answers.routineExperience ?? "none",
+        texturePreferences: answers.texturePreferences ?? [],
+        budget: answers.budget ?? "RANGE_500_1000",
       });
-
-      if (!res.ok) throw new Error("Quiz submission failed");
-
-      const data = await res.json();
+      await new Promise((r) => setTimeout(r, 900)); // let the "analysing" state show
+      const scored = scoreProducts(parsed, products);
+      const recommendations = scored.map((s) => ({
+        id: s.productId,
+        rank: s.rank,
+        score: s.score,
+        reasons: s.reasons,
+        product: products.find((p) => p.id === s.productId)!,
+      })) as unknown as QuizRecommendation[];
       set({
-        quizResponseId: data.quizResponseId,
-        recommendations: data.recommendations,
+        quizResponseId: crypto.randomUUID(),
+        recommendations,
         isSubmitting: false,
       });
     } catch (err) {

@@ -26,7 +26,7 @@ const SKIN_CONCERNS = [
 ];
 
 const SORT_OPTIONS = [
-  { value: "newest", label: "Newest First" },
+  { value: "newest", label: "Featured" },
   { value: "price_asc", label: "Price: Low → High" },
   { value: "price_desc", label: "Price: High → Low" },
 ];
