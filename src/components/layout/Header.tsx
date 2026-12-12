@@ -55,7 +55,7 @@ export function Header() {
         <span className="font-semibold text-white">Sample D2C store</span> by YProjects
         <span className="hidden sm:inline"> · Free shipping above ₹499 · Cash on delivery</span>
         <span className="mx-1.5 text-cream/40">|</span>
-        <a href="https://yprojects.in/#contact" className="underline underline-offset-2 text-white hover:text-blush font-medium">
+        <a href="https://yprojects.in/" className="underline underline-offset-2 text-white hover:text-blush font-medium">
           Get your own store →
         </a>
       </div>

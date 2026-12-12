@@ -17,7 +17,7 @@ export function Footer() {
             </p>
           </div>
           <div className="flex flex-wrap gap-3 shrink-0">
-            <a href="https://yprojects.in/#contact" className="bg-white text-plum px-6 py-3 rounded-full font-semibold text-sm hover:bg-blush transition-colors">
+            <a href="https://yprojects.in/" className="bg-white text-plum px-6 py-3 rounded-full font-semibold text-sm hover:bg-blush transition-colors">
               Get your own store
             </a>
             <a href="https://yprojects.in" className="border border-cream/25 text-white px-6 py-3 rounded-full font-semibold text-sm hover:border-white transition-colors">
